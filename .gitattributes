@@ -1,0 +1,17 @@
+# Treat game assets as binary (no line-ending conversion, no text diffs)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.xcf binary
+*.mp3 binary
+*.m4a binary
+*.aac binary
+*.ogg binary
+*.wav binary
+*.ttf binary
+*.otf binary
+
+# Keep GDevelop project files byte-for-byte as GDevelop writes them
+*.json -text
+*.fnt -text

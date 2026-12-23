@@ -105,23 +105,23 @@
   "resources": {
     "resources": [
       {
-        "file": "assets/NewSprite.png",
+        "file": "assets/images/tiles/newsprite.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite.png\",\"pskl\":{}}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/tiles/newsprite.png\",\"pskl\":{}}",
         "name": "NewSprite",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewTiledSprite2.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"pskl\":{},\"localFilePath\":\"assets/NewTiledSprite2.png\"}",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{},\"localFilePath\":\"assets/images/sprites/newtiledsprite2.png\"}",
         "name": "NewTiledSprite2",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite2.png",
+        "file": "assets/images/tiles/newsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite2",
@@ -129,7 +129,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Space X Chiptune Remix.ogg",
+        "file": "assets/audio/music/space-x-chiptune-remix.ogg",
         "kind": "audio",
         "metadata": "",
         "name": "b5a8c288f7b19c560d2df75d1cb638e9ed4548d2e5c2f8fc1e65a75654078773_Space X Chiptune Remix.ogg",
@@ -143,15 +143,15 @@
         }
       },
       {
-        "file": "assets/NewTiledSprite3.png",
+        "file": "assets/images/tiles/newtiledsprite3.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"pskl\":{},\"localFilePath\":\"assets/NewTiledSprite3.png\"}",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{},\"localFilePath\":\"assets/images/tiles/newtiledsprite3.png\"}",
         "name": "NewTiledSprite3",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewTiledSprite4.png",
+        "file": "assets/images/sprites/newtiledsprite4.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite4",
@@ -159,7 +159,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewTiledSprite.png",
+        "file": "assets/images/tiles/newtiledsprite.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite",
@@ -167,7 +167,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite3.png",
+        "file": "assets/images/misc/newsprite3.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite3",
@@ -175,7 +175,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/8BitOperatorPlus8Regular_DoubleOutlined.png",
+        "file": "assets/fonts/8bitoperatorplus8regular-doubleoutlined.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\8BitOperatorPlus8Regular_DoubleOutlined.png",
@@ -187,7 +187,7 @@
         }
       },
       {
-        "file": "assets/Tiny Coin Pixel.png",
+        "file": "assets/images/sprites/tiny-coin-pixel.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Tiny Coin Pixel.png",
@@ -199,7 +199,7 @@
         }
       },
       {
-        "file": "assets/8BitOperatorPlus8Regular_DoubleOutlined.fnt",
+        "file": "assets/fonts/8bitoperatorplus8regular-doubleoutlined.fnt",
         "kind": "bitmapFont",
         "metadata": "",
         "name": "assets\\8BitOperatorPlus8Regular_DoubleOutlined.fnt",
@@ -210,7 +210,7 @@
         }
       },
       {
-        "file": "assets/VT323-Regular.ttf",
+        "file": "assets/fonts/vt323-regular.ttf",
         "kind": "font",
         "metadata": "",
         "name": "8612da6519a39bab40fb3fb527dd7574679e45f603b2be582cf2d47a6b12b93f_VT323-Regular.ttf",
@@ -221,79 +221,79 @@
         }
       },
       {
-        "file": "assets/default.png",
+        "file": "assets/images/sprites/default.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/default.png\"}",
         "name": "default",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default2.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default2.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newtiledsprite2.png\"}",
         "name": "default2",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default3.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default3.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newtiledsprite2.png\"}",
         "name": "default3",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default4.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default4.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newtiledsprite2.png\"}",
         "name": "default4",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default5.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default5.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newtiledsprite2.png\"}",
         "name": "default5",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default6.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default6.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newtiledsprite2.png\"}",
         "name": "default6",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default7.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default7.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newtiledsprite2.png\"}",
         "name": "default7",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default8.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default8.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newtiledsprite2.png\"}",
         "name": "default8",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default9.png",
+        "file": "assets/images/sprites/default9.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default9.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/default9.png\"}",
         "name": "default9",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default10.png",
+        "file": "assets/images/sprites/default.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default10",
@@ -301,7 +301,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default11.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default11",
@@ -309,7 +309,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default12.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default12",
@@ -317,7 +317,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default13.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default13",
@@ -325,7 +325,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default14.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default14",
@@ -333,7 +333,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default15.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default15",
@@ -341,7 +341,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default16.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default16",
@@ -349,7 +349,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default17.png",
+        "file": "assets/images/misc/default17.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default17",
@@ -357,7 +357,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default18.png",
+        "file": "assets/images/misc/default18.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default18",
@@ -365,7 +365,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default19.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default19",
@@ -373,7 +373,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default20.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default20",
@@ -381,7 +381,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default21.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default21",
@@ -389,7 +389,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default22.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default22",
@@ -397,7 +397,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default23.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default23",
@@ -405,7 +405,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default24.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default24",
@@ -413,7 +413,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default25.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default25",
@@ -421,7 +421,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default26.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default26",
@@ -429,7 +429,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default27.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default27",
@@ -437,7 +437,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default28.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default28",
@@ -445,7 +445,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default29.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default29",
@@ -453,7 +453,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default30.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default30",
@@ -461,7 +461,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default31.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default31",
@@ -469,7 +469,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default32.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default32",
@@ -477,7 +477,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default33.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default33",
@@ -485,7 +485,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default34.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default34",
@@ -493,7 +493,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default35.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default35",
@@ -501,7 +501,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default36.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default36",
@@ -509,7 +509,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default37.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default37",
@@ -517,7 +517,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default38.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default38",
@@ -525,7 +525,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default39.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default39",
@@ -533,7 +533,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default40.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default40",
@@ -541,7 +541,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default41.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default41",
@@ -549,7 +549,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default42.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default42",
@@ -557,7 +557,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default43.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default43",
@@ -565,7 +565,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default44.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default44",
@@ -573,7 +573,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default45.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default45",
@@ -581,7 +581,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default46.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default46",
@@ -589,7 +589,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default47.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default47",
@@ -597,7 +597,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default48.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default48",
@@ -605,7 +605,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default49.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default49",
@@ -613,7 +613,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default50.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default50",
@@ -621,7 +621,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/8BitOperatorPlus8Regular_Edited.png",
+        "file": "assets/fonts/8bitoperatorplus8regular-edited.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\8BitOperatorPlus8Regular_Edited.png",
@@ -633,7 +633,7 @@
         }
       },
       {
-        "file": "assets/Small Grey Button_Hovered.png",
+        "file": "assets/images/ui/small-grey-button-hovered.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Small Grey Button_Hovered.png",
@@ -645,7 +645,7 @@
         }
       },
       {
-        "file": "assets/Small Grey Button_Idle.png",
+        "file": "assets/images/ui/small-grey-button-idle.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Small Grey Button_Idle.png",
@@ -657,7 +657,7 @@
         }
       },
       {
-        "file": "assets/Small Grey Button_Pressed.png",
+        "file": "assets/images/ui/small-grey-button-pressed.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Small Grey Button_Pressed.png",
@@ -669,7 +669,7 @@
         }
       },
       {
-        "file": "assets/8BitOperatorPlus8Regular_Edited.fnt",
+        "file": "assets/fonts/8bitoperatorplus8regular-edited.fnt",
         "kind": "bitmapFont",
         "metadata": "",
         "name": "assets\\8BitOperatorPlus8Regular_Edited.fnt",
@@ -680,15 +680,15 @@
         }
       },
       {
-        "file": "assets/NewSprite4.png",
+        "file": "assets/images/sprites/newsprite4.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite4.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite4.png\"}",
         "name": "NewSprite4",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite5.png",
+        "file": "assets/images/misc/newsprite5.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite5",
@@ -696,7 +696,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite6.png",
+        "file": "assets/images/misc/newsprite6.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite6",
@@ -704,7 +704,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default51.png",
+        "file": "assets/images/sprites/default.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default51",
@@ -712,7 +712,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default52.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default52",
@@ -720,7 +720,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default53.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default53",
@@ -728,7 +728,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default54.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default54",
@@ -736,7 +736,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default55.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default55",
@@ -744,7 +744,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default56.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default56",
@@ -752,7 +752,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default57.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default57",
@@ -760,7 +760,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default58.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default58",
@@ -768,7 +768,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default59.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default59",
@@ -776,7 +776,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default60.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default60",
@@ -784,7 +784,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default61.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default61",
@@ -792,7 +792,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default62.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default62",
@@ -800,7 +800,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default63.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default63",
@@ -808,7 +808,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default64.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default64",
@@ -816,7 +816,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default65.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default65",
@@ -824,7 +824,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default66.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default66",
@@ -832,7 +832,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default67.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default67",
@@ -840,7 +840,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default68.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default68",
@@ -848,7 +848,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default69.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default69",
@@ -856,7 +856,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default70.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default70",
@@ -864,7 +864,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default71.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default71",
@@ -872,7 +872,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default72.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default72",
@@ -880,7 +880,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default73.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default73",
@@ -888,7 +888,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default74.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default74",
@@ -896,7 +896,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default75.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default75",
@@ -904,7 +904,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default76.png",
+        "file": "assets/images/sprites/default9.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default76",
@@ -912,7 +912,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Jump 10.aac",
+        "file": "assets/audio/sfx/jump-10.aac",
         "kind": "audio",
         "metadata": "",
         "name": "a1617bd8c1c5df8e001af5b3256272bbe23bd95bd790a6be6bb2cacc5f7ac15d_Jump 10.aac",
@@ -926,7 +926,7 @@
         }
       },
       {
-        "file": "assets/Walk_09.wav",
+        "file": "assets/audio/sfx/walk-09.wav",
         "kind": "audio",
         "metadata": "",
         "name": "f213fe0846789fb34ea4f0dad5e927ee47b41c12fabb8146d097a4d8eed0fb9b_Walk_09.wav",
@@ -940,7 +940,7 @@
         }
       },
       {
-        "file": "assets/NewSprite7.png",
+        "file": "assets/images/tiles/newsprite7.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite7",
@@ -948,7 +948,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite8.png",
+        "file": "assets/images/tiles/newsprite8.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite8",
@@ -956,7 +956,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite9.png",
+        "file": "assets/images/tiles/newsprite9.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite9",
@@ -964,7 +964,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite10.png",
+        "file": "assets/images/misc/newsprite10.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite10",
@@ -972,7 +972,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite11.png",
+        "file": "assets/images/sprites/newsprite11.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite11",
@@ -980,7 +980,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite12.png",
+        "file": "assets/images/sprites/newsprite12.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite12",
@@ -988,7 +988,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/The Celebrated Minuet.aac",
+        "file": "assets/audio/music/the-celebrated-minuet.aac",
         "kind": "audio",
         "metadata": "",
         "name": "c0270980de65d09e509fbe6e2a8e695d3a6b6eef4b193142d48e226e55d4c18a_The Celebrated Minuet.aac",
@@ -1002,7 +1002,7 @@
         }
       },
       {
-        "file": "assets/NewSprite13.png",
+        "file": "assets/images/sprites/newsprite13.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite13",
@@ -1010,7 +1010,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewTiledSprite5.png",
+        "file": "assets/images/misc/newtiledsprite5.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite5",
@@ -1018,7 +1018,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/MPLUS1p-Bold.ttf",
+        "file": "assets/fonts/mplus1p-bold.ttf",
         "kind": "font",
         "metadata": "",
         "name": "e52c222618e05022eb341c976a201920125d3d17c643c2527d9df54b5d8bcb28_MPLUS1p-Bold.ttf",
@@ -1029,15 +1029,15 @@
         }
       },
       {
-        "file": "ARCADEIMAGE.png",
+        "file": "assets/images/sprites/arcadeimage.png",
         "kind": "image",
-        "metadata": "{\"localFilePath\":\"ARCADEIMAGE.png\",\"extension\":\".png\"}",
+        "metadata": "{\"localFilePath\":\"assets/images/sprites/arcadeimage.png\",\"extension\":\".png\"}",
         "name": "ARCADEIMAGE.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/Grey Circle Ended Line Slider FillBar.png",
+        "file": "assets/images/ui/grey-circle-ended-line-slider-fillbar.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Grey Circle Ended Line FillBar.png",
@@ -1049,7 +1049,7 @@
         }
       },
       {
-        "file": "assets/Grey Circle Ended Line Slider Thumb.png",
+        "file": "assets/images/ui/grey-circle-ended-line-slider-thumb.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Grey Circle Ended Line Thumb.png",
@@ -1061,7 +1061,7 @@
         }
       },
       {
-        "file": "assets/White Circle Ended Line Slider Border.png",
+        "file": "assets/images/ui/white-circle-ended-line-slider-border.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\White Circle Ended Line Border.png",
@@ -1073,7 +1073,7 @@
         }
       },
       {
-        "file": "assets/NotoSansJP-Thin.ttf",
+        "file": "assets/fonts/notosansjp-thin.ttf",
         "kind": "font",
         "metadata": "",
         "name": "f40e19b338c5e8a66a3b1b572f135d9477ab53fcb34ec5ec3f989304d8f12dde_NotoSansJP-Thin.ttf",
@@ -1084,7 +1084,7 @@
         }
       },
       {
-        "file": "assets/White Sleek Button_Hovered.png",
+        "file": "assets/images/ui/white-sleek-button-hovered.png",
         "kind": "image",
         "metadata": "",
         "name": "White Sleek Button_Hovered.png",
@@ -1096,7 +1096,7 @@
         }
       },
       {
-        "file": "assets/White Sleek Button_Idle.png",
+        "file": "assets/images/ui/white-sleek-button-idle.png",
         "kind": "image",
         "metadata": "",
         "name": "White Sleek Button_Idle.png",
@@ -1108,7 +1108,7 @@
         }
       },
       {
-        "file": "assets/White Sleek Button_Pressed.png",
+        "file": "assets/images/ui/white-sleek-button-pressed.png",
         "kind": "image",
         "metadata": "",
         "name": "White Sleek Button_Pressed.png",
@@ -1120,7 +1120,7 @@
         }
       },
       {
-        "file": "assets/WorkSans-Regular.ttf",
+        "file": "assets/fonts/worksans-regular.ttf",
         "kind": "font",
         "metadata": "",
         "name": "WorkSans-Regular.ttf",
@@ -1131,7 +1131,7 @@
         }
       },
       {
-        "file": "assets/Theme 8.aac",
+        "file": "assets/audio/music/theme-8.aac",
         "kind": "audio",
         "metadata": "",
         "name": "48618bd3beb21b1a37aa5a1c22168dff76b6665048892d0b0f14489fef66e75c_Theme 8.aac",
@@ -1145,7 +1145,7 @@
         }
       },
       {
-        "file": "Untitled.png",
+        "file": "assets/images/sprites/untitled.png",
         "kind": "image",
         "metadata": "",
         "name": "Untitled.png",
@@ -1153,7 +1153,7 @@
         "userAdded": false
       },
       {
-        "file": "win.png",
+        "file": "assets/images/sprites/win.png",
         "kind": "image",
         "metadata": "",
         "name": "win.png",
@@ -1161,7 +1161,7 @@
         "userAdded": false
       },
       {
-        "file": "win2.png",
+        "file": "assets/images/sprites/win.png",
         "kind": "image",
         "metadata": "",
         "name": "win2.png",
@@ -1169,7 +1169,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Gold 2.aac",
+        "file": "assets/audio/sfx/gold-2.aac",
         "kind": "audio",
         "metadata": "",
         "name": "95aef1c1a58062c7bcb3d61bdaa14c87a5032d3332ec5c257b359cc1efb5ce87_Gold 2.aac",
@@ -1183,7 +1183,7 @@
         }
       },
       {
-        "file": "assets/NewSprite14.png",
+        "file": "assets/images/sprites/newsprite14.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite14",
@@ -1191,15 +1191,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite15.png",
+        "file": "assets/images/sprites/newsprite15.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite15.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite15.png\"}",
         "name": "NewSprite15",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/8BitOperatorPlus8Regular_Edited2.png",
+        "file": "assets/fonts/8bitoperatorplus8regular-edited2.png",
         "kind": "image",
         "metadata": "",
         "name": "8BitOperatorPlus8Regular_Edited.png",
@@ -1211,7 +1211,7 @@
         }
       },
       {
-        "file": "assets/Border.png",
+        "file": "assets/images/ui/border.png",
         "kind": "image",
         "metadata": "",
         "name": "Border.png",
@@ -1223,7 +1223,7 @@
         }
       },
       {
-        "file": "assets/Border2.png",
+        "file": "assets/images/ui/border2.png",
         "kind": "image",
         "metadata": "",
         "name": "Border2.png",
@@ -1235,7 +1235,7 @@
         }
       },
       {
-        "file": "assets/8BitOperatorPlus8Regular_Edited2.fnt",
+        "file": "assets/fonts/8bitoperatorplus8regular-edited2.fnt",
         "kind": "bitmapFont",
         "metadata": "",
         "name": "8BitOperatorPlus8Regular_Edited.fnt",
@@ -1246,7 +1246,7 @@
         }
       },
       {
-        "file": "assets/sfx_select.ogg",
+        "file": "assets/audio/sfx/sfx-select.ogg",
         "kind": "audio",
         "metadata": "",
         "name": "8ac12da89d0aed1661191165aea62dcd98d5a6cb42b399ea30fdb7b739095e52_sfx_select.ogg",
@@ -1260,7 +1260,7 @@
         }
       },
       {
-        "file": "assets/Alert.aac",
+        "file": "assets/audio/sfx/alert.aac",
         "kind": "audio",
         "metadata": "",
         "name": "3ae7f9ba7591eee4a9f215858cc511dbcb5177ecf8e3bb6b754fefe3ea50b6d7_Alert.aac",
@@ -1274,7 +1274,7 @@
         }
       },
       {
-        "file": "assets/Lose 3.aac",
+        "file": "assets/audio/sfx/lose-3.aac",
         "kind": "audio",
         "metadata": "",
         "name": "6ba89a9f2e7dc36e95d33b19fb5933cd516bce00d5ac6e72ba1bdfe9c98dfe46_Lose 3.aac",
@@ -1288,7 +1288,7 @@
         }
       },
       {
-        "file": "assets/Click_02.aac",
+        "file": "assets/audio/music/click-02.aac",
         "kind": "audio",
         "metadata": "",
         "name": "923517cfc7f1500e851f0bbcdd357fe2b982745b128fcb3acc40d1a229575882_Click_02.aac",
@@ -1302,7 +1302,7 @@
         }
       },
       {
-        "file": "assets/NewTiledSprite6.png",
+        "file": "assets/images/tiles/newtiledsprite6.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite6",
@@ -1310,7 +1310,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Small Plastic Green Round Slider Border.png",
+        "file": "assets/images/ui/small-plastic-green-round-slider-border.png",
         "kind": "image",
         "metadata": "",
         "name": "Small Plastic Green Round Slider Border.png",
@@ -1322,7 +1322,7 @@
         }
       },
       {
-        "file": "assets/Small Plastic Green Round Slider Thumb.png",
+        "file": "assets/images/ui/small-plastic-green-round-slider-thumb.png",
         "kind": "image",
         "metadata": "",
         "name": "Small Plastic Green Round Slider Thumb.png",
@@ -1334,7 +1334,7 @@
         }
       },
       {
-        "file": "assets/Transparent.png",
+        "file": "assets/images/ui/transparent.png",
         "kind": "image",
         "metadata": "",
         "name": "Transparent.png",
@@ -1346,7 +1346,7 @@
         }
       },
       {
-        "file": "assets/NewSprite16.png",
+        "file": "assets/images/tiles/newsprite16.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite16",
@@ -1354,7 +1354,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Celebration.aac",
+        "file": "assets/audio/music/celebration.aac",
         "kind": "audio",
         "metadata": "",
         "name": "3a7e4fdee2c9d5e552a5fc076ae6a069a4989074670d3f2fbf2654af7218eab0_Celebration.aac",
@@ -1368,7 +1368,7 @@
         }
       },
       {
-        "file": "assets/NewSprite19.png",
+        "file": "assets/images/sprites/newsprite19.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite17",
@@ -1376,7 +1376,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite20.png",
+        "file": "assets/images/misc/newsprite20.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewSprite18",
@@ -1384,7 +1384,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Night in the Castle2.aac",
+        "file": "assets/audio/music/night-in-the-castle2.aac",
         "kind": "audio",
         "metadata": "",
         "name": "19f6db08fc742c65d0d38945a104f647dc9fe0b1b4e0a84d726c7553e65855e0_Night in the Castle.aac",
@@ -1398,7 +1398,7 @@
         }
       },
       {
-        "file": "assets/Blue Button_Hovered.png",
+        "file": "assets/images/ui/blue-button-hovered.png",
         "kind": "image",
         "metadata": "",
         "name": "Blue Button_Hovered.png",
@@ -1410,7 +1410,7 @@
         }
       },
       {
-        "file": "assets/Blue Button_Idle.png",
+        "file": "assets/images/ui/blue-button-idle.png",
         "kind": "image",
         "metadata": "",
         "name": "Blue Button_Idle.png",
@@ -1422,7 +1422,7 @@
         }
       },
       {
-        "file": "assets/Blue Button_Pressed.png",
+        "file": "assets/images/ui/blue-button-pressed.png",
         "kind": "image",
         "metadata": "",
         "name": "Blue Button_Pressed.png",
@@ -1434,7 +1434,7 @@
         }
       },
       {
-        "file": "assets/NewSprite22.png",
+        "file": "assets/images/sprites/newsprite22.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite19",
@@ -1442,7 +1442,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Lose 5.aac",
+        "file": "assets/audio/music/lose-5.aac",
         "kind": "audio",
         "metadata": "",
         "name": "b392d04c4df861fb2f8376aa04297fc14f7c886efaf2fbd737471fd7cfcf81fd_Lose 5.aac",
@@ -1456,7 +1456,7 @@
         }
       },
       {
-        "file": "assets/sfx_disappear.ogg",
+        "file": "assets/audio/sfx/sfx-disappear.ogg",
         "kind": "audio",
         "metadata": "",
         "name": "35aa5ee3b9d4c5d61ea17af8dbcd09793677502645b7e9236468691780ca3d3d_sfx_disappear.ogg",
@@ -1470,7 +1470,7 @@
         }
       },
       {
-        "file": "assets/NewTiledSprite8.png",
+        "file": "assets/images/tiles/newtiledsprite8.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite7",
@@ -1478,15 +1478,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite23.png",
+        "file": "assets/images/sprites/newsprite23.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite23.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite23.png\"}",
         "name": "NewSprite20",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/Theme 4.aac",
+        "file": "assets/audio/sfx/theme-4.aac",
         "kind": "audio",
         "metadata": "",
         "name": "d934540a99e37852f07dd0aa5d8a95ff0a49a7f86dd354d9d6241d3ad6ba716f_Theme 4.aac",
@@ -1500,7 +1500,7 @@
         }
       },
       {
-        "file": "assets/Awkward Apocalyptic Pickup.aac",
+        "file": "assets/audio/sfx/awkward-apocalyptic-pickup.aac",
         "kind": "audio",
         "metadata": "",
         "name": "6955818c23f2668de7dc55be73ea8c063e2687a6d6c134ed6bea11fe0ef02408_Awkward Apocalyptic Pickup.aac",
@@ -1514,7 +1514,7 @@
         }
       },
       {
-        "file": "assets/48 - Helgi the Hero Bold (Sega-style FM Synth Remix).aac",
+        "file": "assets/audio/sfx/48-helgi-the-hero-bold-sega-style-fm-synth-remix.aac",
         "kind": "audio",
         "metadata": "",
         "name": "828e82cacf7edb5d14f490de6fca0e8a28c7531718f1d3b6064e82717e854af4_48 - Helgi the Hero Bold (Sega-style FM Synth Remix).aac",
@@ -1528,7 +1528,7 @@
         }
       },
       {
-        "file": "assets/Improv for Evil.aac",
+        "file": "assets/audio/music/improv-for-evil.aac",
         "kind": "audio",
         "metadata": "",
         "name": "68e04f79bc08aee15acde811d1c5cd37514bf661e624e42352bd61b372749f03_Improv for Evil.aac",
@@ -1542,7 +1542,7 @@
         }
       },
       {
-        "file": "assets/NewSprite24.png",
+        "file": "assets/images/sprites/newsprite24.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite21",
@@ -1550,7 +1550,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite25.png",
+        "file": "assets/images/tiles/newsprite25.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewSprite22",
@@ -1558,7 +1558,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/22 - Escape from the Planet of the Lobsters.aac",
+        "file": "assets/audio/sfx/22-escape-from-the-planet-of-the-lobsters.aac",
         "kind": "audio",
         "metadata": "",
         "name": "7562b7efe6a974f073b8794dcccb40467624f5ad64fafc5d8e94706c549c63b9_22 - Escape from the Planet of the Lobsters.aac",
@@ -1572,7 +1572,7 @@
         }
       },
       {
-        "file": "assets/NewTiledSprite9.png",
+        "file": "assets/images/tiles/newtiledsprite9.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite8",
@@ -1580,7 +1580,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite26.png",
+        "file": "assets/images/tiles/newsprite26.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite23",
@@ -1588,7 +1588,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite27.png",
+        "file": "assets/images/sprites/newsprite27.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite24",
@@ -1596,7 +1596,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Limit 70.aac",
+        "file": "assets/audio/music/limit-70.aac",
         "kind": "audio",
         "metadata": "",
         "name": "9a8a4ab6f8fdf67f1582cbde43e37b55f14b29db34c215da343c05cdeccff92c_Limit 70.aac",
@@ -1610,7 +1610,7 @@
         }
       },
       {
-        "file": "Ontwerp zonder titel (1).png",
+        "file": "assets/images/misc/ontwerp-zonder-titel-1.png",
         "kind": "image",
         "metadata": "",
         "name": "Ontwerp zonder titel (1).png",
@@ -1618,7 +1618,7 @@
         "userAdded": false
       },
       {
-        "file": "diva's house.png",
+        "file": "assets/images/sprites/divas-house.png",
         "kind": "image",
         "metadata": "",
         "name": "diva's house.png",
@@ -1626,7 +1626,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite28.png",
+        "file": "assets/images/sprites/newsprite28.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite25",
@@ -1634,7 +1634,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Gold 4.aac",
+        "file": "assets/audio/sfx/gold-4.aac",
         "kind": "audio",
         "metadata": "",
         "name": "44ddc3462dc07246225aaf1879f2daed6a983622380026dfe523482ab3710cf0_Gold 4.aac",
@@ -1648,7 +1648,7 @@
         }
       },
       {
-        "file": "assets/NewSprite29.png",
+        "file": "assets/images/sprites/newsprite29.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite26",
@@ -1656,7 +1656,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Baltic Levity.aac",
+        "file": "assets/audio/music/baltic-levity.aac",
         "kind": "audio",
         "metadata": "",
         "name": "44e0d788c2a9f24678c046690411b61a7b80ab5ef8e6d27d7b07ff0eda1942b4_Baltic Levity.aac",
@@ -1670,7 +1670,7 @@
         }
       },
       {
-        "file": "assets/NewSprite30.png",
+        "file": "assets/images/sprites/newsprite30.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite27",
@@ -1678,7 +1678,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/PressStart2P-Regular.ttf",
+        "file": "assets/fonts/pressstart2p-regular.ttf",
         "kind": "font",
         "metadata": "",
         "name": "44904f17cd5efc06565a08838d627234cda763a6406798f0cbbdf1cf60c676b3_PressStart2P-Regular.ttf",
@@ -1689,7 +1689,7 @@
         }
       },
       {
-        "file": "assets/NewTiledSprite10.png",
+        "file": "assets/images/misc/newtiledsprite10.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewTiledSprite9",
@@ -1697,7 +1697,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewTiledSprite11.png",
+        "file": "assets/images/sprites/newtiledsprite11.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewTiledSprite10",
@@ -1705,7 +1705,7 @@
         "userAdded": false
       },
       {
-        "file": "prices voiceline.mp3",
+        "file": "assets/audio/sfx/prices-voiceline.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "prices voiceline.mp3",
@@ -1715,7 +1715,7 @@
         "userAdded": false
       },
       {
-        "file": "fake menu buttons.png",
+        "file": "assets/images/sprites/fake-menu-buttons.png",
         "kind": "image",
         "metadata": "",
         "name": "fake menu buttons.png",
@@ -1723,7 +1723,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Blue Circle Ended Line Slider FillBar.png",
+        "file": "assets/images/ui/blue-circle-ended-line-slider-fillbar.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Blue Circle Ended Line FillBar.png",
@@ -1735,7 +1735,7 @@
         }
       },
       {
-        "file": "assets/Blue Circle Ended Line Slider Thumb.png",
+        "file": "assets/images/ui/blue-circle-ended-line-slider-thumb.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Blue Circle Ended Line Thumb.png",
@@ -1747,15 +1747,15 @@
         }
       },
       {
-        "file": "assets/NewSprite31.png",
+        "file": "assets/images/sprites/newsprite31.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite31.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite31.png\"}",
         "name": "NewSprite28",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite32.png",
+        "file": "assets/images/sprites/newsprite32.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite29",
@@ -1763,7 +1763,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/38 - This Mad Gnosis.aac",
+        "file": "assets/audio/music/38-this-mad-gnosis.aac",
         "kind": "audio",
         "metadata": "",
         "name": "20cf22715dfa608bb070b131f6f3c1ae1df2f0663a992e20dd68d837edfca052_38 - This Mad Gnosis.aac",
@@ -1777,7 +1777,7 @@
         }
       },
       {
-        "file": "kick.mp3",
+        "file": "assets/audio/sfx/kick.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "kick.mp3",
@@ -1787,7 +1787,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/27 - Victory of the Swine.aac",
+        "file": "assets/audio/music/27-victory-of-the-swine.aac",
         "kind": "audio",
         "metadata": "",
         "name": "c35dfd2a54b17c301f837dad1f9aee111fd85dd0ff01828eb5534f7050bc87c2_27 - Victory of the Swine.aac",
@@ -1801,7 +1801,7 @@
         }
       },
       {
-        "file": "assets/NewSprite33.png",
+        "file": "assets/images/tiles/newsprite33.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite30",
@@ -1809,7 +1809,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite34.png",
+        "file": "assets/images/sprites/newsprite34.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite31",
@@ -1817,7 +1817,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/29 - Cheap Speed Think Fast.aac",
+        "file": "assets/audio/music/29-cheap-speed-think-fast.aac",
         "kind": "audio",
         "metadata": "",
         "name": "2162c368a3e9f731c9289c2f61e18c347f2fe691552a7145aa015d0729c106fa_29 - Cheap Speed Think Fast.aac",
@@ -1831,7 +1831,7 @@
         }
       },
       {
-        "file": "assets/NewSprite35.png",
+        "file": "assets/images/sprites/newsprite35.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite32",
@@ -1839,7 +1839,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite36.png",
+        "file": "assets/images/sprites/newsprite36.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite33",
@@ -1847,7 +1847,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Night in Venice.aac",
+        "file": "assets/audio/music/night-in-venice.aac",
         "kind": "audio",
         "metadata": "",
         "name": "3938a34c4b22efe9c3bfe7a3c4413bdc65468d15944869fd733517f647ea38b7_Night in Venice.aac",
@@ -1861,7 +1861,7 @@
         }
       },
       {
-        "file": "assets/NewSprite37.png",
+        "file": "assets/images/sprites/newsprite37.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite34",
@@ -1869,7 +1869,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/The Britons.aac",
+        "file": "assets/audio/music/the-britons.aac",
         "kind": "audio",
         "metadata": "",
         "name": "c854ee2db4ed8420f5fb3657d5a77082292dafa7c27ed66f133e35603bea6395_The Britons.aac",
@@ -1883,23 +1883,23 @@
         }
       },
       {
-        "file": "assets/NewSprite38.png",
+        "file": "assets/images/sprites/newsprite38.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite38.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite38.png\"}",
         "name": "NewSprite35",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite39.png",
+        "file": "assets/images/sprites/newsprite39.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite39.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite39.png\"}",
         "name": "NewSprite36",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewTiledSprite12.png",
+        "file": "assets/images/tiles/newtiledsprite12.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite11",
@@ -1907,15 +1907,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite40.png",
+        "file": "assets/images/sprites/newsprite40.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite40.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite40.png\"}",
         "name": "NewSprite37",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/32 - famicommunist manifesto.aac",
+        "file": "assets/audio/music/32-famicommunist-manifesto.aac",
         "kind": "audio",
         "metadata": "",
         "name": "824ceb44fd0c1656d52bf6dcc0f0f08104e24c0beef9e3e0a9905a90dd2745f8_32 - famicommunist manifesto.aac",
@@ -1929,7 +1929,7 @@
         }
       },
       {
-        "file": "assets/02 - it is dangerous to be lonely without a sword (chiptune).aac",
+        "file": "assets/audio/music/02-it-is-dangerous-to-be-lonely-without-a-sword-chiptune.aac",
         "kind": "audio",
         "metadata": "",
         "name": "7ab01ec2e4e637121ac1863295ff39cb9093aaca57d5e4cc635406a1f98677f5_02 - it is dangerous to be lonely without a sword (chiptune).aac",
@@ -1943,7 +1943,7 @@
         }
       },
       {
-        "file": "assets/Patron Saint of Heists.aac",
+        "file": "assets/audio/music/patron-saint-of-heists.aac",
         "kind": "audio",
         "metadata": "",
         "name": "9dd211aef596973146813eef8708b34987aef1eb6f49272034ec30df56b0e176_Patron Saint of Heists.aac",
@@ -1957,7 +1957,7 @@
         }
       },
       {
-        "file": "assets/NewSprite41.png",
+        "file": "assets/images/tiles/newsprite41.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite38",
@@ -1965,7 +1965,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite42.png",
+        "file": "assets/images/sprites/newsprite42.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite39",
@@ -1973,7 +1973,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite43.png",
+        "file": "assets/images/sprites/newsprite43.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite40",
@@ -1981,7 +1981,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite44.png",
+        "file": "assets/images/sprites/newsprite44.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite41",
@@ -1989,7 +1989,7 @@
         "userAdded": false
       },
       {
-        "file": "u_cs6o615ob2-mono-505080.mp3",
+        "file": "assets/audio/sfx/u-cs6o615ob2-mono-505080.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "u_cs6o615ob2-mono-505080.mp3",
@@ -1999,7 +1999,7 @@
         "userAdded": false
       },
       {
-        "file": "u_cs6o615ob2-mono-505079.mp3",
+        "file": "assets/audio/sfx/u-cs6o615ob2-mono-505080.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "u_cs6o615ob2-mono-505079.mp3",
@@ -2009,7 +2009,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite45.png",
+        "file": "assets/images/sprites/newsprite45.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite42",
@@ -2017,7 +2017,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite46.png",
+        "file": "assets/images/sprites/newsprite46.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite43",
@@ -2025,7 +2025,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite47.png",
+        "file": "assets/images/sprites/newsprite47.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite44",
@@ -2033,7 +2033,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Silkscreen-Regular.ttf",
+        "file": "assets/fonts/silkscreen-regular.ttf",
         "kind": "font",
         "metadata": "",
         "name": "758a5ad5d3131fef02a270e9ab7ab030db457b06730add8a0b31581a76b93470_Silkscreen-Regular.ttf",
@@ -2044,7 +2044,7 @@
         }
       },
       {
-        "file": "assets/Downtown Boogie.aac",
+        "file": "assets/audio/music/downtown-boogie.aac",
         "kind": "audio",
         "metadata": "",
         "name": "65d2524bf89daae21798edf4302b5178779ea16e1ce80a7fcfcac62f9e605ad2_Downtown Boogie.aac",
@@ -2058,7 +2058,7 @@
         }
       },
       {
-        "file": "assets/Red Button With Stone Frame_Hovered.png",
+        "file": "assets/images/ui/red-button-with-stone-frame-hovered.png",
         "kind": "image",
         "metadata": "",
         "name": "Red Button With Stone Frame_Hovered.png",
@@ -2070,7 +2070,7 @@
         }
       },
       {
-        "file": "assets/Red Button With Stone Frame_Idle.png",
+        "file": "assets/images/ui/red-button-with-stone-frame-idle.png",
         "kind": "image",
         "metadata": "",
         "name": "Red Button With Stone Frame_Idle.png",
@@ -2082,7 +2082,7 @@
         }
       },
       {
-        "file": "assets/Red Button With Stone Frame_Pressed.png",
+        "file": "assets/images/ui/red-button-with-stone-frame-pressed.png",
         "kind": "image",
         "metadata": "",
         "name": "Red Button With Stone Frame_Pressed.png",
@@ -2094,7 +2094,7 @@
         }
       },
       {
-        "file": "assets/Roboto-Regular.ttf",
+        "file": "assets/fonts/roboto-regular.ttf",
         "kind": "font",
         "metadata": "",
         "name": "Roboto-Regular.ttf",
@@ -2105,7 +2105,7 @@
         }
       },
       {
-        "file": "assets/NewSprite48.png",
+        "file": "assets/images/sprites/newsprite48.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite45",
@@ -2113,7 +2113,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/14 - return to the planet of the lobsters.aac",
+        "file": "assets/audio/sfx/14-return-to-the-planet-of-the-lobsters.aac",
         "kind": "audio",
         "metadata": "",
         "name": "96674055ce2e5f270a44602ba8d340824ad3172a4cea45514e990ff70411b2a4_14 - return to the planet of the lobsters.aac",
@@ -2127,7 +2127,7 @@
         }
       },
       {
-        "file": "assets/NewSprite49.png",
+        "file": "assets/images/sprites/newsprite49.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite46",
@@ -2135,7 +2135,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/31 - youthful elf seeking adventure.aac",
+        "file": "assets/audio/music/31-youthful-elf-seeking-adventure.aac",
         "kind": "audio",
         "metadata": "",
         "name": "ccfec88c40272c9dffa2ec8d82fbc5439a3eef5e9d2a80fa5683be814bb1c2fb_31 - youthful elf seeking adventure.aac",
@@ -2149,7 +2149,7 @@
         }
       },
       {
-        "file": "assets/NewSprite50.png",
+        "file": "assets/images/sprites/newsprite50.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite47",
@@ -2157,7 +2157,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite51.png",
+        "file": "assets/images/sprites/newsprite51.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite48",
@@ -2165,7 +2165,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite52.png",
+        "file": "assets/images/sprites/newsprite52.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite49",
@@ -2173,15 +2173,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite53.png",
+        "file": "assets/images/sprites/newsprite53.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite53.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite53.png\"}",
         "name": "NewSprite50",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite54.png",
+        "file": "assets/images/sprites/newsprite54.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite51",
@@ -2189,7 +2189,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/ARCADEIMAGE.png",
+        "file": "assets/images/sprites/arcadeimage-2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "ARCADEIMAGE",
@@ -2197,7 +2197,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite55.png",
+        "file": "assets/images/sprites/newsprite55.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite52",
@@ -2205,7 +2205,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite56.png",
+        "file": "assets/images/sprites/newsprite56.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite53",
@@ -2213,7 +2213,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 173754.png",
+        "file": "assets/images/misc/screenshot-2026-09-20-173754.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 173754.png",
@@ -2221,7 +2221,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 173823.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-173823.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 173823.png",
@@ -2229,7 +2229,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 173834.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-173834.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 173834.png",
@@ -2237,7 +2237,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 173936.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-173936.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 173936.png",
@@ -2245,7 +2245,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 173945.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-173945.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 173945.png",
@@ -2253,7 +2253,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 173956.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-173956.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 173956.png",
@@ -2261,7 +2261,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 174010.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-174010.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 174010.png",
@@ -2269,7 +2269,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 174025.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-174025.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 174025.png",
@@ -2277,7 +2277,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 174039.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-174039.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 174039.png",
@@ -2285,7 +2285,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 174054.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-174054.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 174054.png",
@@ -2293,7 +2293,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 174108.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-174108.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 174108.png",
@@ -2301,7 +2301,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 174131.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-174131.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 174131.png",
@@ -2309,7 +2309,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20 174144.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-174144.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20 174144.png",
@@ -2317,7 +2317,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20173824.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-173823.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20173824.png",
@@ -2325,7 +2325,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20173835.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-173834.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20173835.png",
@@ -2333,7 +2333,7 @@
         "userAdded": false
       },
       {
-        "file": "Screenshot 2026-09-20173937.png",
+        "file": "assets/images/sprites/screenshot-2026-09-20-173936.png",
         "kind": "image",
         "metadata": "",
         "name": "Screenshot 2026-09-20173937.png",
@@ -2341,7 +2341,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite57.png",
+        "file": "assets/images/sprites/newsprite57.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite54",
@@ -2349,7 +2349,7 @@
         "userAdded": false
       },
       {
-        "file": "DIVAICON.png",
+        "file": "assets/images/misc/divaicon.png",
         "kind": "image",
         "metadata": "",
         "name": "DIVAICON.png",
@@ -2357,7 +2357,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Square White Slider Border.png",
+        "file": "assets/images/ui/square-white-slider-border.png",
         "kind": "image",
         "metadata": "",
         "name": "Square White Slider Border.png",
@@ -2369,7 +2369,7 @@
         }
       },
       {
-        "file": "assets/Square White Slider Fill Bar.png",
+        "file": "assets/images/ui/square-white-slider-fill-bar.png",
         "kind": "image",
         "metadata": "",
         "name": "Square White Slider Fill Bar.png",
@@ -2381,7 +2381,7 @@
         }
       },
       {
-        "file": "assets/Square White Slider Thumb.png",
+        "file": "assets/images/ui/square-white-slider-thumb.png",
         "kind": "image",
         "metadata": "",
         "name": "Square White Slider Thumb.png",
@@ -2393,7 +2393,7 @@
         }
       },
       {
-        "file": "assets/AudioOff.png",
+        "file": "assets/images/sprites/audiooff.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\AudioOff.png",
@@ -2405,7 +2405,7 @@
         }
       },
       {
-        "file": "assets/AudioOn.png",
+        "file": "assets/images/sprites/audioon.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\AudioOn.png",
@@ -2417,7 +2417,7 @@
         }
       },
       {
-        "file": "assets/Darkening.png",
+        "file": "assets/images/ui/darkening.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Darkening.png",
@@ -2429,7 +2429,7 @@
         }
       },
       {
-        "file": "assets/GearIcon.png",
+        "file": "assets/images/sprites/gearicon.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\GearIcon.png",
@@ -2441,7 +2441,7 @@
         }
       },
       {
-        "file": "assets/ARCADEIMAGE2.png",
+        "file": "assets/images/sprites/arcadeimage2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "ARCADEIMAGE2",
@@ -2449,7 +2449,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Sunny Rasta.aac",
+        "file": "assets/audio/music/sunny-rasta.aac",
         "kind": "audio",
         "metadata": "",
         "name": "6cbce81a7e7cd46eeacef6f6688bdd82136497c3b9ba5b510d77e068b7bf52e2_Sunny Rasta.aac",
@@ -2463,7 +2463,7 @@
         }
       },
       {
-        "file": "assets/Kenney Blocks.ttf",
+        "file": "assets/fonts/kenney-blocks.ttf",
         "kind": "font",
         "metadata": "",
         "name": "b6fd0cb2a1206afe3882f0187839aac780734a091c5e6c57ee25c84acdc1a499_Kenney Blocks.ttf",
@@ -2474,7 +2474,7 @@
         }
       },
       {
-        "file": "assets/NewSprite58.png",
+        "file": "assets/images/sprites/newsprite58.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite55",
@@ -2482,7 +2482,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite59.png",
+        "file": "assets/images/sprites/newsprite59.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite56",
@@ -2490,7 +2490,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite60.png",
+        "file": "assets/images/sprites/newsprite60.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite57",
@@ -2498,7 +2498,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite61.png",
+        "file": "assets/images/sprites/newsprite61.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite58",
@@ -2506,7 +2506,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Epic Boss Battle.aac",
+        "file": "assets/audio/music/epic-boss-battle.aac",
         "kind": "audio",
         "metadata": "",
         "name": "20cf126eb6af22a79ebdefaf678127a45db4f1ff5475504b1bdacab0078821d1_Epic Boss Battle.aac",
@@ -2520,7 +2520,7 @@
         }
       },
       {
-        "file": "assets/NewSprite62.png",
+        "file": "assets/images/sprites/newsprite62.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite59",
@@ -2528,7 +2528,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite63.png",
+        "file": "assets/images/sprites/newsprite63.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite60",
@@ -2536,7 +2536,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Consecrated Ground.aac",
+        "file": "assets/audio/music/consecrated-ground.aac",
         "kind": "audio",
         "metadata": "",
         "name": "600b574f10947751340cc590601c32ebb8ebd9a6369a68ef707a7a7743830c33_Consecrated Ground.aac",
@@ -2550,47 +2550,47 @@
         }
       },
       {
-        "file": "assets/NewSprite64.png",
+        "file": "assets/images/misc/newsprite64.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite64.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/newsprite64.png\"}",
         "name": "NewSprite61",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite65.png",
+        "file": "assets/images/misc/newsprite65.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite65.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/newsprite65.png\"}",
         "name": "NewSprite62",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite65.png",
+        "file": "assets/images/misc/newsprite65.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite65.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/newsprite65.png\"}",
         "name": "NewSprite63",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite65.png",
+        "file": "assets/images/misc/newsprite65.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite65.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/newsprite65.png\"}",
         "name": "NewSprite64",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite65.png",
+        "file": "assets/images/misc/newsprite65.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite65.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/newsprite65.png\"}",
         "name": "NewSprite65",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default2.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/default2.png",
@@ -2598,15 +2598,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/default77.png",
+        "file": "assets/images/misc/default77.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default77.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default77.png\"}",
         "name": "assets/default2",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default78.png",
+        "file": "assets/images/misc/default78.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "assets/default3",
@@ -2614,7 +2614,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default79.png",
+        "file": "assets/images/sprites/default79.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "assets/default4",
@@ -2622,15 +2622,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite66.png",
+        "file": "assets/images/sprites/newsprite66.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite66.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite66.png\"}",
         "name": "NewSprite66",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/Theme 7.aac",
+        "file": "assets/audio/music/theme-7.aac",
         "kind": "audio",
         "metadata": "",
         "name": "c61674be4b47a7d5b220eec0cde2890652d7447069339e5b448f9eb852b98a03_Theme 7.aac",
@@ -2644,7 +2644,7 @@
         }
       },
       {
-        "file": "assets/default19.png",
+        "file": "assets/images/sprites/newtiledsprite2.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/default19.png",
@@ -2652,7 +2652,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite.png",
+        "file": "assets/images/tiles/newsprite.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/NewSprite.png",
@@ -2660,7 +2660,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite67.png",
+        "file": "assets/images/sprites/newsprite67.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite67",
@@ -2668,7 +2668,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/GloriaHallelujah-Regular.ttf",
+        "file": "assets/fonts/gloriahallelujah-regular.ttf",
         "kind": "font",
         "metadata": "",
         "name": "5f8b00629b1f7b8fbe4181d3c8296c76117b0d7f7ad534d45470070c10ba6e09_GloriaHallelujah-Regular.ttf",
@@ -2679,7 +2679,7 @@
         }
       },
       {
-        "file": "assets/Blue Button_Hovered.png",
+        "file": "assets/images/sprites/blue-button-hovered.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/Blue Button_Hovered.png",
@@ -2687,7 +2687,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite56.png",
+        "file": "assets/images/sprites/newsprite56.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/NewSprite56.png",
@@ -2695,7 +2695,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite68.png",
+        "file": "assets/images/sprites/newsprite68.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "assets/NewSprite56",
@@ -2703,7 +2703,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Blue Circle Ended Line Slider Thumb.png",
+        "file": "assets/images/sprites/blue-circle-ended-line-slider-thumb.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/Blue Circle Ended Line Slider Thumb.png",
@@ -2711,7 +2711,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite69.png",
+        "file": "assets/images/sprites/newsprite69.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite68",
@@ -2719,7 +2719,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/New Adventure.aac",
+        "file": "assets/audio/music/new-adventure.aac",
         "kind": "audio",
         "metadata": "",
         "name": "1c67c5b43b781d75dde2857a69095dd9232b1ef5e65327f81fe0c846696c538b_New Adventure.aac",
@@ -2733,7 +2733,7 @@
         }
       },
       {
-        "file": "assets/Kenney Mini Square.ttf",
+        "file": "assets/fonts/kenney-mini-square.ttf",
         "kind": "font",
         "metadata": "",
         "name": "5e2e3fcc57885d5e510934e621be5f8dd7a5b6425cf46ef38073e3d2c3b04048_Kenney Mini Square.ttf",
@@ -2744,7 +2744,7 @@
         }
       },
       {
-        "file": "assets/Kenney Mini.ttf",
+        "file": "assets/fonts/kenney-mini.ttf",
         "kind": "font",
         "metadata": "",
         "name": "5e2e3fcc57885d5e510934e621be5f8dd7a5b6425cf46ef38073e3d2c3b04048_Kenney Mini.ttf",
@@ -2755,7 +2755,7 @@
         }
       },
       {
-        "file": "assets/NewSprite41.png",
+        "file": "assets/images/tiles/newsprite41.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/NewSprite41.png",
@@ -2763,15 +2763,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite28.png",
+        "file": "assets/images/sprites/newsprite28.png",
         "kind": "image",
-        "metadata": "{\"localFilePath\":\"assets/NewSprite28.png\",\"extension\":\".png\"}",
+        "metadata": "{\"localFilePath\":\"assets/images/sprites/newsprite28.png\",\"extension\":\".png\"}",
         "name": "assets/NewSprite28.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite46.png",
+        "file": "assets/images/sprites/newsprite46.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/NewSprite46.png",
@@ -2779,7 +2779,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite19.png",
+        "file": "assets/images/sprites/newsprite19.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/NewSprite19.png",
@@ -2787,7 +2787,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/37 - Reason of the Itch.aac",
+        "file": "assets/audio/music/37-reason-of-the-itch.aac",
         "kind": "audio",
         "metadata": "",
         "name": "aac53b22a50f8ec3aa3c1ffd40ce57ca19762470dc7685b58104392545bee49b_37 - Reason of the Itch.aac",
@@ -2801,7 +2801,7 @@
         }
       },
       {
-        "file": "assets/NewSprite70.png",
+        "file": "assets/images/sprites/newsprite70.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite69",
@@ -2809,15 +2809,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite71.png",
+        "file": "assets/images/sprites/newsprite71.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite71.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite71.png\"}",
         "name": "NewSprite70",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite72.png",
+        "file": "assets/images/sprites/newsprite72.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite71",
@@ -2825,7 +2825,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default.png",
+        "file": "assets/images/sprites/default.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/default.png",
@@ -2833,7 +2833,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Beat Thee.aac",
+        "file": "assets/audio/music/beat-thee.aac",
         "kind": "audio",
         "metadata": "",
         "name": "7a13c742cf9c642a6cce07e1d65ffdd6e4df8448f8569f16361fa8d6f3b26de4_Beat Thee.aac",
@@ -2847,7 +2847,7 @@
         }
       },
       {
-        "file": "assets/Square Blue Slider Border.png",
+        "file": "assets/images/ui/square-blue-slider-border.png",
         "kind": "image",
         "metadata": "",
         "name": "Square Blue Slider Border.png",
@@ -2859,7 +2859,7 @@
         }
       },
       {
-        "file": "assets/Square Blue Slider Fill Bar.png",
+        "file": "assets/images/ui/square-blue-slider-fill-bar.png",
         "kind": "image",
         "metadata": "",
         "name": "Square Blue Slider Fill Bar.png",
@@ -2871,7 +2871,7 @@
         }
       },
       {
-        "file": "assets/Square Blue Slider Thumb.png",
+        "file": "assets/images/ui/square-blue-slider-thumb.png",
         "kind": "image",
         "metadata": "",
         "name": "Square Blue Slider Thumb.png",
@@ -2883,7 +2883,7 @@
         }
       },
       {
-        "file": "assets/default80.png",
+        "file": "assets/images/sprites/default80.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default77",
@@ -2891,7 +2891,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Silkscreen-Bold.ttf",
+        "file": "assets/fonts/silkscreen-bold.ttf",
         "kind": "font",
         "metadata": "",
         "name": "ecf7f6cb89e16c44e3b5a9c8abb703ba6cbc52eb8529353125f4f5caed404144_Silkscreen-Bold.ttf",
@@ -2902,7 +2902,7 @@
         }
       },
       {
-        "file": "TOP 50 PHONK SONGS OF 2025 - MOST POPULAR TIKTOK PHONKS 2025.mp3",
+        "file": "assets/audio/music/top-50-phonk-songs-of-2025-most-popular-tiktok-phonks-2025.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "TOP 50 PHONK SONGS OF 2025 - MOST POPULAR TIKTOK PHONKS 2025.mp3",
@@ -2912,15 +2912,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite74.png",
+        "file": "assets/images/sprites/newsprite74.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite74.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite74.png\"}",
         "name": "NewSprite72",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewTiledSprite13.png",
+        "file": "assets/images/sprites/newtiledsprite13.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite12",
@@ -2928,7 +2928,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite75.png",
+        "file": "assets/images/sprites/newsprite11.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite73",
@@ -2936,7 +2936,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default81.png",
+        "file": "assets/images/sprites/default81.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default78",
@@ -2944,7 +2944,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Click_01.aac",
+        "file": "assets/audio/sfx/click-01.aac",
         "kind": "audio",
         "metadata": "",
         "name": "da0877017d351d77a464918a156e243162bb0b7e56598a0812ad49a1e6300e94_Click_01.aac",
@@ -2958,7 +2958,7 @@
         }
       },
       {
-        "file": "assets/NewSprite76.png",
+        "file": "assets/images/sprites/newsprite76.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite74",
@@ -2966,7 +2966,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite77.png",
+        "file": "assets/images/sprites/newsprite77.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite75",
@@ -2974,7 +2974,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/New sound effect.wav",
+        "file": "assets/audio/sfx/new-sound-effect.wav",
         "kind": "audio",
         "metadata": "{\"extension\":\".wav\",\"jfxr\":{\"data\":\"{\\\"_version\\\":1,\\\"_name\\\":\\\"Default 6\\\",\\\"_locked\\\":[],\\\"sampleRate\\\":44100,\\\"attack\\\":0,\\\"sustain\\\":5,\\\"sustainPunch\\\":0,\\\"decay\\\":0,\\\"tremoloDepth\\\":0,\\\"tremoloFrequency\\\":10,\\\"frequency\\\":385.3282845704599,\\\"frequencySweep\\\":-9999.999999999698,\\\"frequencyDeltaSweep\\\":0,\\\"repeatFrequency\\\":0,\\\"frequencyJump1Onset\\\":33,\\\"frequencyJump1Amount\\\":0,\\\"frequencyJump2Onset\\\":66,\\\"frequencyJump2Amount\\\":0,\\\"harmonics\\\":0,\\\"harmonicsFalloff\\\":0.5,\\\"waveform\\\":\\\"sine\\\",\\\"interpolateNoise\\\":true,\\\"vibratoDepth\\\":0,\\\"vibratoFrequency\\\":10,\\\"squareDuty\\\":50,\\\"squareDutySweep\\\":0,\\\"flangerOffset\\\":0,\\\"flangerOffsetSweep\\\":0,\\\"bitCrush\\\":16,\\\"bitCrushSweep\\\":0,\\\"lowPassCutoff\\\":22050,\\\"lowPassCutoffSweep\\\":0,\\\"highPassCutoff\\\":0,\\\"highPassCutoffSweep\\\":0,\\\"compression\\\":1,\\\"normalization\\\":true,\\\"amplification\\\":100}\",\"name\":\"New sound effect\"}}",
         "name": "New sound effect",
@@ -2984,7 +2984,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Click_03.aac",
+        "file": "assets/audio/sfx/click-03.aac",
         "kind": "audio",
         "metadata": "",
         "name": "f5d3ffae911b06f5a36cc912f77f25acdd0a6e0e2fad464b2a524ec3064881f2_Click_03.aac",
@@ -2998,7 +2998,7 @@
         }
       },
       {
-        "file": "assets/Kenney Rocket.ttf",
+        "file": "assets/fonts/kenney-rocket.ttf",
         "kind": "font",
         "metadata": "",
         "name": "a7525df1cce09eecd517873e6ebe7294b7789f189d624770913570e40b1c6c92_Kenney Rocket.ttf",
@@ -3009,7 +3009,7 @@
         }
       },
       {
-        "file": "assets/Flat light joystick border.png",
+        "file": "assets/images/misc/flat-light-joystick-border.png",
         "kind": "image",
         "metadata": "",
         "name": "Flat light joystick border.png",
@@ -3021,7 +3021,7 @@
         }
       },
       {
-        "file": "assets/Flat light joystick thumb.png",
+        "file": "assets/images/misc/flat-light-joystick-thumb.png",
         "kind": "image",
         "metadata": "",
         "name": "Flat light joystick thumb.png",
@@ -3033,7 +3033,7 @@
         }
       },
       {
-        "file": "assets/Small Light Grey Button_Hovered.png",
+        "file": "assets/images/ui/small-light-grey-button-hovered.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Small Light Grey Button_Hovered.png",
@@ -3045,7 +3045,7 @@
         }
       },
       {
-        "file": "assets/Small Light Grey Button_Idle.png",
+        "file": "assets/images/ui/small-light-grey-button-idle.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Small Light Grey Button_Idle.png",
@@ -3057,7 +3057,7 @@
         }
       },
       {
-        "file": "assets/Small Light Grey Button_Pressed.png",
+        "file": "assets/images/ui/small-light-grey-button-pressed.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\Small Light Grey Button_Pressed.png",
@@ -3069,7 +3069,7 @@
         }
       },
       {
-        "file": "assets/NewSprite78.png",
+        "file": "assets/images/misc/newsprite78.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite76",
@@ -3077,15 +3077,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite79.png",
+        "file": "assets/images/sprites/newsprite79.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite79.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite79.png\"}",
         "name": "NewSprite77",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite80.png",
+        "file": "assets/images/sprites/newsprite80.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite78",
@@ -3093,7 +3093,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Square White Toggle_Off.png",
+        "file": "assets/images/sprites/square-white-toggle-off.png",
         "kind": "image",
         "metadata": "",
         "name": "Square White Toggle_Off.png",
@@ -3105,7 +3105,7 @@
         }
       },
       {
-        "file": "assets/Square White Toggle_On.png",
+        "file": "assets/images/sprites/square-white-toggle-on.png",
         "kind": "image",
         "metadata": "",
         "name": "Square White Toggle_On.png",
@@ -3117,7 +3117,7 @@
         }
       },
       {
-        "file": "assets/Flat Bar Blue Fill Bar.png",
+        "file": "assets/images/ui/flat-bar-blue-fill-bar.png",
         "kind": "image",
         "metadata": "",
         "name": "Flat Bar Blue Fill Bar.png",
@@ -3129,7 +3129,7 @@
         }
       },
       {
-        "file": "assets/Flat Bar White Border.png",
+        "file": "assets/images/ui/flat-bar-white-border.png",
         "kind": "image",
         "metadata": "",
         "name": "Flat Bar White Border.png",
@@ -3141,7 +3141,7 @@
         }
       },
       {
-        "file": "assets/NewSprite81.png",
+        "file": "assets/images/sprites/newsprite81.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite79",
@@ -3149,7 +3149,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite82.png",
+        "file": "assets/images/sprites/newsprite82.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite80",
@@ -3157,7 +3157,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Kenney High.ttf",
+        "file": "assets/fonts/kenney-high.ttf",
         "kind": "font",
         "metadata": "",
         "name": "29a325d4623fa82220ec5850621533a599109f4300f54bb88838d1124110b39a_Kenney High.ttf",
@@ -3168,7 +3168,7 @@
         }
       },
       {
-        "file": "Plants vs. Zombies Music - Cerebrawl VasebreakerMP3_320K.mp3.mp3",
+        "file": "assets/audio/music/plants-vs-zombies-music-cerebrawl-vasebreakermp3-320k.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "Plants vs. Zombies Music - Cerebrawl VasebreakerMP3_320K.mp3.mp3",
@@ -3178,7 +3178,7 @@
         "userAdded": false
       },
       {
-        "file": "(Audio) 20261025-1754-21.2947918.m4a",
+        "file": "assets/audio/music/audio-20261025-1754-21-2947918.m4a",
         "kind": "audio",
         "metadata": "",
         "name": "(Audio) 20261025-1754-21.2947918.m4a",
@@ -3188,7 +3188,7 @@
         "userAdded": false
       },
       {
-        "file": "Woody Tombstones DLC Woods - Plants vs. Zombies DLC Edition..mp3",
+        "file": "assets/audio/music/woody-tombstones-dlc-woods-plants-vs-zombies-dlc-edition.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "Woody Tombstones DLC Woods - Plants vs. Zombies DLC Edition..mp3",
@@ -3198,7 +3198,7 @@
         "userAdded": false
       },
       {
-        "file": "reverse woods.mp3",
+        "file": "assets/audio/music/reverse-woods.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "reverse woods.mp3",
@@ -3208,7 +3208,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite83.png",
+        "file": "assets/images/misc/newsprite83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite81",
@@ -3216,15 +3216,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite84.png",
+        "file": "assets/images/sprites/newsprite84.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite84.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite84.png\"}",
         "name": "NewSprite82",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default82.png",
+        "file": "assets/images/misc/default82.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default79",
@@ -3232,7 +3232,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default82.png",
+        "file": "assets/images/misc/default82.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default80",
@@ -3240,7 +3240,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default82.png",
+        "file": "assets/images/misc/default82.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default81",
@@ -3248,7 +3248,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default82.png",
+        "file": "assets/images/misc/default82.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default82",
@@ -3256,7 +3256,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default83.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default83",
@@ -3264,7 +3264,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default84.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default84",
@@ -3272,7 +3272,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default85.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default85",
@@ -3280,7 +3280,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default86.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default86",
@@ -3288,7 +3288,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default87.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default87",
@@ -3296,7 +3296,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default88.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default88",
@@ -3304,7 +3304,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default89.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default89",
@@ -3312,7 +3312,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default90.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default90",
@@ -3320,7 +3320,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default91.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default91",
@@ -3328,7 +3328,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default92.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default92",
@@ -3336,7 +3336,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default93.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default93",
@@ -3344,7 +3344,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default94.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default94",
@@ -3352,7 +3352,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default95.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default95",
@@ -3360,7 +3360,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default96.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default96",
@@ -3368,7 +3368,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default97.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default97",
@@ -3376,7 +3376,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default98.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default98",
@@ -3384,7 +3384,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default99.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default99",
@@ -3392,7 +3392,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default100.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default100",
@@ -3400,7 +3400,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default101.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default101",
@@ -3408,7 +3408,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default102.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default102",
@@ -3416,7 +3416,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default103.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default103",
@@ -3424,7 +3424,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default104.png",
+        "file": "assets/images/misc/default104.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default104",
@@ -3432,7 +3432,7 @@
         "userAdded": false
       },
       {
-        "file": "Plants vs. Zombies Music - Cerebrawl VasebreakerMP3_320K.mp4.mp3",
+        "file": "assets/audio/music/plants-vs-zombies-music-cerebrawl-vasebreakermp3-320k.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "Plants vs. Zombies Music - Cerebrawl VasebreakerMP3_320K.mp4.mp3",
@@ -3442,7 +3442,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default105.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default105",
@@ -3450,7 +3450,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default106.png",
+        "file": "assets/images/misc/default106.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default106",
@@ -3458,7 +3458,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default107.png",
+        "file": "assets/images/misc/default107.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default107",
@@ -3466,7 +3466,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default108.png",
+        "file": "assets/images/misc/default108.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default108",
@@ -3474,7 +3474,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default109.png",
+        "file": "assets/images/misc/default109.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default109",
@@ -3482,7 +3482,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default110.png",
+        "file": "assets/images/misc/default110.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default110",
@@ -3490,7 +3490,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default111.png",
+        "file": "assets/images/misc/default111.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default111",
@@ -3498,7 +3498,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default112.png",
+        "file": "assets/images/misc/default112.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default112",
@@ -3506,7 +3506,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default113.png",
+        "file": "assets/images/misc/default113.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default113",
@@ -3514,7 +3514,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default114.png",
+        "file": "assets/images/misc/default114.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default114",
@@ -3522,7 +3522,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default115.png",
+        "file": "assets/images/misc/default115.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default115",
@@ -3530,7 +3530,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default116.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default116",
@@ -3538,7 +3538,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default117.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default117",
@@ -3546,7 +3546,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default118.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default118",
@@ -3554,7 +3554,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default119.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default119",
@@ -3562,7 +3562,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default120.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default120",
@@ -3570,7 +3570,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default121.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default121",
@@ -3578,7 +3578,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default122.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default122",
@@ -3586,7 +3586,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default123.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default123",
@@ -3594,7 +3594,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default124.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default124",
@@ -3602,7 +3602,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default125.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default125",
@@ -3610,7 +3610,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default126.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default126",
@@ -3618,7 +3618,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default127.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default127",
@@ -3626,7 +3626,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default128.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default128",
@@ -3634,7 +3634,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default129.png",
+        "file": "assets/images/misc/default105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default129",
@@ -3642,7 +3642,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default130.png",
+        "file": "assets/images/misc/default130.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default130",
@@ -3650,31 +3650,31 @@
         "userAdded": false
       },
       {
-        "file": "assets/default131.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default131.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default131",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default132.png",
+        "file": "assets/images/misc/default132.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default132.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default132.png\"}",
         "name": "default132",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default133.png",
+        "file": "assets/images/misc/default133.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default133.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default133.png\"}",
         "name": "default133",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default134.png",
+        "file": "assets/images/misc/default134.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default134",
@@ -3682,39 +3682,39 @@
         "userAdded": false
       },
       {
-        "file": "assets/default135.png",
+        "file": "assets/images/misc/default135.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default135.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default135.png\"}",
         "name": "default135",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default136.png",
+        "file": "assets/images/misc/default136.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default136.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default136.png\"}",
         "name": "default136",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default137.png",
+        "file": "assets/images/misc/default137.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default137.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default137.png\"}",
         "name": "default137",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default138.png",
+        "file": "assets/images/misc/default138.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default138.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default138.png\"}",
         "name": "default138",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default139.png",
+        "file": "assets/images/misc/default139.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default139",
@@ -3722,135 +3722,135 @@
         "userAdded": false
       },
       {
-        "file": "assets/default140.png",
+        "file": "assets/images/misc/default140.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default140.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default140.png\"}",
         "name": "default140",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default141.png",
+        "file": "assets/images/misc/default141.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default141.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default141.png\"}",
         "name": "default141",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default142.png",
+        "file": "assets/images/misc/default142.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default142.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default142.png\"}",
         "name": "default142",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default143.png",
+        "file": "assets/images/misc/default143.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default143.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default143.png\"}",
         "name": "default143",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default144.png",
+        "file": "assets/images/misc/default144.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default144.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default144.png\"}",
         "name": "default144",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default145.png",
+        "file": "assets/images/misc/default145.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default145.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default145.png\"}",
         "name": "default145",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default146.png",
+        "file": "assets/images/misc/default146.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default146.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default146.png\"}",
         "name": "default146",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default147.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default147.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default147",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default148.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default148.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default148",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default149.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default149.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default149",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default150.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default150.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default150",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default151.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default151.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default151",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default152.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default152.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default152",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default153.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default153.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default153",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default154.png",
+        "file": "assets/images/misc/default131.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default154.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default131.png\"}",
         "name": "default154",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/default155.png",
+        "file": "assets/images/misc/default155.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/default155.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/default155.png\"}",
         "name": "default155",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite85.png",
+        "file": "assets/images/sprites/newsprite11.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite83",
@@ -3858,7 +3858,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default156.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default156",
@@ -3866,7 +3866,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default157.png",
+        "file": "assets/images/sprites/default157.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default157",
@@ -3874,7 +3874,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default158.png",
+        "file": "assets/images/sprites/default158.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default158",
@@ -3882,7 +3882,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default159.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default159",
@@ -3890,7 +3890,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default160.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default160",
@@ -3898,7 +3898,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default161.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default161",
@@ -3906,7 +3906,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default162.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default162",
@@ -3914,7 +3914,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default163.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default163",
@@ -3922,7 +3922,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default164.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default164",
@@ -3930,7 +3930,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default165.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default165",
@@ -3938,7 +3938,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default166.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default166",
@@ -3946,7 +3946,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default167.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default167",
@@ -3954,7 +3954,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default168.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default168",
@@ -3962,7 +3962,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default169.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default169",
@@ -3970,7 +3970,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default170.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default170",
@@ -3978,7 +3978,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default171.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default171",
@@ -3986,7 +3986,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default172.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default172",
@@ -3994,7 +3994,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default173.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default173",
@@ -4002,7 +4002,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default174.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default174",
@@ -4010,7 +4010,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default175.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default175",
@@ -4018,7 +4018,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default176.png",
+        "file": "assets/images/misc/default83.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default176",
@@ -4026,7 +4026,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/default177.png",
+        "file": "assets/images/misc/default104.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "default177",
@@ -4034,7 +4034,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Coins 2.aac",
+        "file": "assets/audio/sfx/coins-2.aac",
         "kind": "audio",
         "metadata": "",
         "name": "b9ab279dc8ac9ec62164444742695824b9806e01cb49f710937ebdce919e72ee_Coins 2.aac",
@@ -4048,7 +4048,7 @@
         }
       },
       {
-        "file": "assets/Sound 4.aac",
+        "file": "assets/audio/sfx/sound-4.aac",
         "kind": "audio",
         "metadata": "",
         "name": "63e01a098ce2342b1087362cc58facd252a36f3bec2302eecc011a78ace9f805_Sound 4.aac",
@@ -4062,7 +4062,7 @@
         }
       },
       {
-        "file": "assets/NewSprite86.png",
+        "file": "assets/images/sprites/newsprite86.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite84",
@@ -4070,15 +4070,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewTiledSprite14.png",
+        "file": "assets/images/tiles/newtiledsprite14.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"pskl\":{},\"localFilePath\":\"assets/NewTiledSprite14.png\"}",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{},\"localFilePath\":\"assets/images/tiles/newtiledsprite14.png\"}",
         "name": "NewTiledSprite13",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "bob bob bob bob bob and bob ar...m4a",
+        "file": "assets/audio/sfx/bob-bob-bob-bob-bob-and-bob-ar.m4a",
         "kind": "audio",
         "metadata": "",
         "name": "bob bob bob bob bob and bob ar...m4a",
@@ -4088,7 +4088,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/White 1Bit Square Slider Border.png",
+        "file": "assets/images/ui/white-1bit-square-slider-border.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\White 1Bit Square Slider Border.png",
@@ -4100,7 +4100,7 @@
         }
       },
       {
-        "file": "assets/White 1Bit Square Slider Fill Bar.png",
+        "file": "assets/images/ui/white-1bit-square-slider-fill-bar.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\White 1Bit Square Slider Fill Bar.png",
@@ -4112,7 +4112,7 @@
         }
       },
       {
-        "file": "assets/White 1Bit Square Slider Thumb.png",
+        "file": "assets/images/ui/white-1bit-square-slider-thumb.png",
         "kind": "image",
         "metadata": "",
         "name": "assets\\White 1Bit Square Slider Thumb.png",
@@ -4124,15 +4124,15 @@
         }
       },
       {
-        "file": "assets/NewSprite87.png",
+        "file": "assets/images/sprites/newsprite87.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite87.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite87.png\"}",
         "name": "NewSprite85",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite88.png",
+        "file": "assets/images/sprites/newsprite88.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite86",
@@ -4140,7 +4140,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/JotiOne-Regular.ttf",
+        "file": "assets/fonts/jotione-regular.ttf",
         "kind": "font",
         "metadata": "",
         "name": "a8c7c959ab7f3dbb0fcf98d5355fb8839186d33f3c9d7203ef20450fa5a72091_JotiOne-Regular.ttf",
@@ -4151,7 +4151,7 @@
         }
       },
       {
-        "file": "assets/NewSprite89.png",
+        "file": "assets/images/sprites/newsprite89.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite87",
@@ -4159,7 +4159,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite90.png",
+        "file": "assets/images/misc/newsprite90.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite88",
@@ -4167,15 +4167,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite91.png",
+        "file": "assets/images/misc/newsprite91.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite91.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/newsprite91.png\"}",
         "name": "NewSprite89",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite92.png",
+        "file": "assets/images/misc/newsprite92.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite90",
@@ -4183,7 +4183,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite93.png",
+        "file": "assets/images/misc/newsprite93.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite91",
@@ -4191,7 +4191,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite94.png",
+        "file": "assets/images/misc/newsprite92.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite92",
@@ -4199,7 +4199,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite95.png",
+        "file": "assets/images/sprites/newsprite95.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite93",
@@ -4207,7 +4207,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite96.png",
+        "file": "assets/images/sprites/newsprite96.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite94",
@@ -4215,7 +4215,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/And Just Like That.aac",
+        "file": "assets/audio/music/and-just-like-that.aac",
         "kind": "audio",
         "metadata": "",
         "name": "e988bd501f87293c044d1291cf7cb45fcbe8d8db1bb9208a40a215bbb9343e3d_And Just Like That.aac",
@@ -4229,7 +4229,7 @@
         }
       },
       {
-        "file": "assets/NewSprite97.png",
+        "file": "assets/images/tiles/newsprite97.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewSprite95",
@@ -4237,7 +4237,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite98.png",
+        "file": "assets/images/tiles/newsprite98.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewSprite96",
@@ -4245,7 +4245,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite99.png",
+        "file": "assets/images/sprites/newsprite99.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite97",
@@ -4253,15 +4253,15 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite100.png",
+        "file": "assets/images/sprites/newsprite100.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite100.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite100.png\"}",
         "name": "NewSprite98",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "Woody Tombstones DLC Woods - Plants vs. Zombies DLC Edition.2.mp3",
+        "file": "assets/audio/music/woody-tombstones-dlc-woods-plants-vs-zombies-dlc-edition.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "Woody Tombstones DLC Woods - Plants vs. Zombies DLC Edition.2.mp3",
@@ -4271,7 +4271,7 @@
         "userAdded": false
       },
       {
-        "file": "sigmamusicart-background-music-jazz-597003.mp3",
+        "file": "assets/audio/music/sigmamusicart-background-music-jazz-597003.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "sigmamusicart-background-music-jazz-597003.mp3",
@@ -4281,7 +4281,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite101.png",
+        "file": "assets/images/sprites/newsprite101.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite99",
@@ -4289,7 +4289,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Kenney Rocket Square.ttf",
+        "file": "assets/fonts/kenney-rocket-square.ttf",
         "kind": "font",
         "metadata": "",
         "name": "230dad49e1cb1d076ffee25fbe334f5f9921aea9d4364d60196d4c03191fbe86_Kenney Rocket Square.ttf",
@@ -4300,7 +4300,7 @@
         }
       },
       {
-        "file": "assets/Arpent.aac",
+        "file": "assets/audio/music/arpent.aac",
         "kind": "audio",
         "metadata": "",
         "name": "a598036bcd1fb543be69949ab98132f9e638badfea907ca7411809a44fa915fd_Arpent.aac",
@@ -4314,7 +4314,7 @@
         }
       },
       {
-        "file": "assets/LoadingScreenBackground.png",
+        "file": "assets/images/misc/loadingscreenbackground.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "LoadingScreenBackground",
@@ -4322,223 +4322,223 @@
         "userAdded": false
       },
       {
-        "file": "assets/desktop-icon-512.png",
+        "file": "assets/images/icons/desktop-icon-512.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/desktop-icon-512.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/desktop-icon-512.png\"}",
         "name": "desktop-icon-512.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/android-icon-192.png",
+        "file": "assets/images/icons/android-icon-192.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/android-icon-192.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-icon-192.png\"}",
         "name": "android-icon-192.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/android-icon-144.png",
+        "file": "assets/images/icons/android-icon-144.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/android-icon-144.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-icon-144.png\"}",
         "name": "android-icon-144.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/android-icon-96.png",
+        "file": "assets/images/icons/android-icon-96.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/android-icon-96.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-icon-96.png\"}",
         "name": "android-icon-96.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/android-icon-72.png",
+        "file": "assets/images/icons/android-icon-72.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/android-icon-72.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-icon-72.png\"}",
         "name": "android-icon-72.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/android-icon-48.png",
+        "file": "assets/images/icons/android-icon-48.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/android-icon-48.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-icon-48.png\"}",
         "name": "android-icon-48.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/android-icon-36.png",
+        "file": "assets/images/icons/android-icon-36.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/android-icon-36.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-icon-36.png\"}",
         "name": "android-icon-36.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/android-windowSplashScreenAnimatedIcon.png",
+        "file": "assets/images/icons/android-windowsplashscreenanimatedicon.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/android-windowSplashScreenAnimatedIcon.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-windowsplashscreenanimatedicon.png\"}",
         "name": "android-windowSplashScreenAnimatedIcon.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-1024.png",
+        "file": "assets/images/icons/ios-icon-1024.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-1024.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-1024.png\"}",
         "name": "ios-icon-1024.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-180.png",
+        "file": "assets/images/icons/ios-icon-180.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-180.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-180.png\"}",
         "name": "ios-icon-180.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-167.png",
+        "file": "assets/images/icons/ios-icon-167.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-167.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-167.png\"}",
         "name": "ios-icon-167.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-152.png",
+        "file": "assets/images/icons/ios-icon-152.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-152.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-152.png\"}",
         "name": "ios-icon-152.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-144.png",
+        "file": "assets/images/icons/android-icon-144.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-144.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-icon-144.png\"}",
         "name": "ios-icon-144.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-120.png",
+        "file": "assets/images/icons/ios-icon-120.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-120.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-120.png\"}",
         "name": "ios-icon-120.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-114.png",
+        "file": "assets/images/icons/ios-icon-114.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-114.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-114.png\"}",
         "name": "ios-icon-114.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-100.png",
+        "file": "assets/images/icons/ios-icon-100.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-100.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-100.png\"}",
         "name": "ios-icon-100.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-87.png",
+        "file": "assets/images/icons/ios-icon-87.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-87.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-87.png\"}",
         "name": "ios-icon-87.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-80.png",
+        "file": "assets/images/icons/ios-icon-80.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-80.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-80.png\"}",
         "name": "ios-icon-80.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-76.png",
+        "file": "assets/images/icons/ios-icon-76.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-76.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-76.png\"}",
         "name": "ios-icon-76.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-72.png",
+        "file": "assets/images/icons/android-icon-72.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-72.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/android-icon-72.png\"}",
         "name": "ios-icon-72.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-60.png",
+        "file": "assets/images/icons/ios-icon-60.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-60.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-60.png\"}",
         "name": "ios-icon-60.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-58.png",
+        "file": "assets/images/icons/ios-icon-58.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-58.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-58.png\"}",
         "name": "ios-icon-58.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-57.png",
+        "file": "assets/images/icons/ios-icon-57.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-57.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-57.png\"}",
         "name": "ios-icon-57.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-50.png",
+        "file": "assets/images/icons/ios-icon-50.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-50.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-50.png\"}",
         "name": "ios-icon-50.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-40.png",
+        "file": "assets/images/icons/ios-icon-40.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-40.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-40.png\"}",
         "name": "ios-icon-40.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-29.png",
+        "file": "assets/images/icons/ios-icon-29.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-29.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-29.png\"}",
         "name": "ios-icon-29.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-20.png",
+        "file": "assets/images/icons/ios-icon-20.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"./assets/ios-icon-20.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/icons/ios-icon-20.png\"}",
         "name": "ios-icon-20.png",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite102.png",
+        "file": "assets/images/sprites/newsprite102.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite100",
@@ -4546,7 +4546,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite103.png",
+        "file": "assets/images/sprites/newsprite103.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite101",
@@ -4554,7 +4554,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/24 - hungry ghost fever.aac",
+        "file": "assets/audio/music/24-hungry-ghost-fever.aac",
         "kind": "audio",
         "metadata": "",
         "name": "802aca4290983d1ca6157205d25a381ef0ccf88d15ff0d2d50e602943ed14bc2_24 - hungry ghost fever.aac",
@@ -4568,7 +4568,7 @@
         }
       },
       {
-        "file": "assets/NewSprite104.png",
+        "file": "assets/images/sprites/newsprite104.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite102",
@@ -4576,7 +4576,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite105.png",
+        "file": "assets/images/sprites/newsprite105.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite103",
@@ -4584,7 +4584,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite106.png",
+        "file": "assets/images/sprites/newsprite106.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite104",
@@ -4592,7 +4592,7 @@
         "userAdded": false
       },
       {
-        "file": "mr-beast-phonk-meme.mp3",
+        "file": "assets/audio/sfx/mr-beast-phonk-meme.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "mr-beast-phonk-meme.mp3",
@@ -4602,7 +4602,7 @@
         "userAdded": false
       },
       {
-        "file": "TOP 50 PHONK SONGS OF 2025 - MOST POPULAR TIKTOK PHONKS2026.mp3",
+        "file": "assets/audio/music/top-50-phonk-songs-of-2025-most-popular-tiktok-phonks-2025.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "TOP 50 PHONK SONGS OF 2025 - MOST POPULAR TIKTOK PHONKS2026.mp3",
@@ -4612,39 +4612,39 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite107.png",
+        "file": "assets/images/sprites/newsprite107.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite107.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite107.png\"}",
         "name": "NewSprite105",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite108.png",
+        "file": "assets/images/sprites/newsprite108.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite108.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite108.png\"}",
         "name": "NewSprite106",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite109.png",
+        "file": "assets/images/sprites/newsprite109.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite109.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite109.png\"}",
         "name": "NewSprite107",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite110.png",
+        "file": "assets/images/misc/newsprite110.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite110.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/misc/newsprite110.png\"}",
         "name": "NewSprite108",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/47 - cassette culture.aac",
+        "file": "assets/audio/music/47-cassette-culture.aac",
         "kind": "audio",
         "metadata": "",
         "name": "42b898ccee71ab684938f2a9fcf084599f19c502e817746be2c110198e17a495_47 - cassette culture.aac",
@@ -4658,7 +4658,7 @@
         }
       },
       {
-        "file": "assets/Organ Filler.aac",
+        "file": "assets/audio/music/organ-filler.aac",
         "kind": "audio",
         "metadata": "",
         "name": "10e8854c8519bb106f17345538b8b4c0f29257e77064f9779a3d349159373895_Organ Filler.aac",
@@ -4672,7 +4672,7 @@
         }
       },
       {
-        "file": "assets/NewSprite111.png",
+        "file": "assets/images/sprites/newsprite111.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite109",
@@ -4680,7 +4680,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite112.png",
+        "file": "assets/images/sprites/newsprite112.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite110",
@@ -4688,7 +4688,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite113.png",
+        "file": "assets/images/misc/newsprite113.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite111",
@@ -4696,7 +4696,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite114.png",
+        "file": "assets/images/sprites/newsprite114.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite112",
@@ -4704,7 +4704,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite115.png",
+        "file": "assets/images/sprites/newsprite115.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite113",
@@ -4712,7 +4712,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite116.png",
+        "file": "assets/images/sprites/newsprite116.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite114",
@@ -4720,7 +4720,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite117.png",
+        "file": "assets/images/sprites/newsprite117.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite115",
@@ -4728,7 +4728,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite118.png",
+        "file": "assets/images/sprites/newsprite118.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite116",
@@ -4736,7 +4736,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite119.png",
+        "file": "assets/images/sprites/newsprite119.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite117",
@@ -4744,7 +4744,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/LoadingScreenBackground2.png",
+        "file": "assets/images/ui/loadingscreenbackground2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "LoadingScreenBackground2",
@@ -4752,7 +4752,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-20.png2.png",
+        "file": "assets/images/misc/ios-icon-20-png2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "ios-icon-20.png2",
@@ -4760,7 +4760,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/desktop-icon-512.png2.png",
+        "file": "assets/images/misc/desktop-icon-512-png2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "desktop-icon-512.png2",
@@ -4768,7 +4768,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/ios-icon-100.png2.png",
+        "file": "assets/images/misc/ios-icon-100-png2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "ios-icon-100.png2",
@@ -4776,7 +4776,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/BubbleRound.ttf",
+        "file": "assets/fonts/bubbleround.ttf",
         "kind": "font",
         "metadata": "",
         "name": "e6c3525ee53d0b38c821e5d2d7e80aaf0d4783cc3973d4295b8c8e143d01d5f2_BubbleRound.ttf",
@@ -4787,15 +4787,15 @@
         }
       },
       {
-        "file": "assets/NewSprite120.png",
+        "file": "assets/images/sprites/newsprite120.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite120.png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/images/sprites/newsprite120.png\"}",
         "name": "NewSprite118",
         "smoothed": true,
         "userAdded": false
       },
       {
-        "file": "assets/FillBar.png",
+        "file": "assets/images/misc/fillbar.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "FillBar",
@@ -4803,7 +4803,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Thumb.png",
+        "file": "assets/images/ui/thumb.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "Thumb",
@@ -4811,7 +4811,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Background.png",
+        "file": "assets/images/ui/background.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "Background",
@@ -4819,7 +4819,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/FillBar2.png",
+        "file": "assets/images/ui/fillbar2.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "FillBar2",
@@ -4827,7 +4827,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Idle.png",
+        "file": "assets/images/ui/idle.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "Idle",
@@ -4835,7 +4835,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Hovered.png",
+        "file": "assets/images/ui/hovered.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "Hovered",
@@ -4843,7 +4843,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Pressed.png",
+        "file": "assets/images/ui/pressed.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
         "name": "Pressed",
@@ -4851,7 +4851,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite121.png",
+        "file": "assets/images/sprites/newsprite121.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite2.png",
@@ -4859,7 +4859,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite122.png",
+        "file": "assets/images/sprites/newsprite122.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite4.png",
@@ -4867,7 +4867,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite123.png",
+        "file": "assets/images/misc/newsprite123.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite9.png",
@@ -4875,7 +4875,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite124.png",
+        "file": "assets/images/sprites/newsprite124.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite10.png",
@@ -216937,244 +216937,299 @@
     "folderName": "__ROOT",
     "children": [
       {
-        "itemName": "startdisclamer"
-      },
-      {
-        "itemName": "Patches"
-      },
-      {
-        "itemName": "Untitled scene"
-      },
-      {
-        "itemName": "Endless"
-      },
-      {
-        "itemName": "Tutorial"
-      },
-      {
-        "itemName": "diva's vs angrys"
-      },
-      {
-        "itemName": "diva's vs angrys 2"
-      },
-      {
-        "itemName": "diva's vs angrys 3"
-      },
-      {
-        "itemName": "diva's vs angrys 4"
-      },
-      {
-        "itemName": "editor 1"
-      },
-      {
-        "itemName": "editor2"
-      },
-      {
-        "itemName": "editor3"
-      },
-      {
-        "itemName": "editor4"
-      },
-      {
-        "itemName": "editor5"
-      },
-      {
-        "itemName": "editor6"
-      },
-      {
-        "itemName": "editor7"
-      },
-      {
-        "itemName": "getting up"
-      },
-      {
-        "itemName": "getting up fast"
-      },
-      {
-        "itemName": "getting down"
-      },
-      {
-        "itemName": "steps and deps"
-      },
-      {
-        "itemName": "long"
-      },
-      {
-        "itemName": "infinite"
-      },
-      {
-        "itemName": "revers 1"
-      },
-      {
-        "itemName": "BOSS"
-      },
-      {
-        "itemName": "battle"
-      },
-      {
-        "itemName": "battle HARD"
-      },
-      {
-        "itemName": "BIG2"
-      },
-      {
-        "itemName": "DOBELGANGER"
-      },
-      {
-        "itemName": "ISLAND"
-      },
-      {
-        "itemName": "ISLAND HELL"
-      },
-      {
-        "itemName": "BIG"
-      },
-      {
-        "itemName": "CASTLE"
-      },
-      {
-        "itemName": "CASTLE2"
-      },
-      {
-        "itemName": "SPEED"
-      },
-      {
-        "itemName": "1V1"
-      },
-      {
-        "itemName": "SEASONS"
-      },
-      {
-        "itemName": "DARNESS"
-      },
-      {
-        "itemName": "PIZZA"
-      },
-      {
-        "itemName": "SNOW"
-      },
-      {
-        "itemName": "flipped"
-      },
-      {
-        "itemName": "PLANET"
-      },
-      {
-        "itemName": "HELL"
-      },
-      {
-        "itemName": "sea"
-      },
-      {
-        "itemName": "night"
-      },
-      {
-        "itemName": "night stuck"
-      },
-      {
-        "itemName": "hard1"
-      },
-      {
-        "itemName": "level3"
-      },
-      {
-        "itemName": "Ultimate Boss"
-      },
-      {
-        "itemName": "revers 3"
-      },
-      {
-        "itemName": "scene2"
-      },
-      {
-        "itemName": "revers 2"
-      },
-      {
-        "itemName": "start"
-      },
-      {
-        "itemName": "start  ore"
-      },
-      {
-        "itemName": "stats"
-      },
-      {
-        "itemName": "startselectbattle"
-      },
-      {
-        "itemName": "startquit?"
-      },
-      {
-        "itemName": "level select"
-      },
-      {
-        "itemName": "level select es"
-      },
-      {
-        "itemName": "revers select"
-      },
-      {
-        "itemName": "level select bwa1"
-      },
-      {
-        "itemName": "level select bwa1 es"
-      },
-      {
-        "itemName": "level select dp2"
-      },
-      {
-        "itemName": "level select dp2 es"
-      },
-      {
-        "itemName": "level select p2"
-      },
-      {
-        "itemName": "level select p2 es"
-      },
-      {
-        "itemName": "death"
-      },
-      {
-        "itemName": "death2"
-      },
-      {
-        "itemName": "Win"
-      },
-      {
-        "itemName": "settings"
-      },
-      {
-        "itemName": "settings2"
-      },
-      {
-        "itemName": "avatar"
-      },
-      {
-        "itemName": "shop"
-      },
-      {
-        "itemName": "shop es"
-      },
-      {
-        "itemName": "shopMENU"
-      },
-      {
-        "itemName": "diva tool"
-      },
-      {
-        "itemName": "S"
-      },
-      {
-        "itemName": "credits"
-      },
-      {
-        "itemName": "diva's"
-      },
-      {
-        "itemName": "selection mode"
-      },
-      {
-        "itemName": "select editor"
+        "folderName": "Boot",
+        "children": [
+          {
+            "itemName": "startdisclamer"
+          },
+          {
+            "itemName": "Patches"
+          }
+        ]
+      },
+      {
+        "folderName": "Main menu",
+        "children": [
+          {
+            "itemName": "start"
+          },
+          {
+            "itemName": "start  ore"
+          },
+          {
+            "itemName": "startquit?"
+          },
+          {
+            "itemName": "selection mode"
+          },
+          {
+            "itemName": "settings"
+          },
+          {
+            "itemName": "stats"
+          },
+          {
+            "itemName": "avatar"
+          },
+          {
+            "itemName": "credits"
+          },
+          {
+            "itemName": "diva's"
+          }
+        ]
+      },
+      {
+        "folderName": "Shop",
+        "children": [
+          {
+            "itemName": "shopMENU"
+          },
+          {
+            "itemName": "shop"
+          },
+          {
+            "itemName": "shop es"
+          },
+          {
+            "itemName": "diva tool"
+          }
+        ]
+      },
+      {
+        "folderName": "Level select",
+        "children": [
+          {
+            "itemName": "level select"
+          },
+          {
+            "itemName": "level select es"
+          },
+          {
+            "itemName": "level select bwa1"
+          },
+          {
+            "itemName": "level select bwa1 es"
+          },
+          {
+            "itemName": "level select dp2"
+          },
+          {
+            "itemName": "level select dp2 es"
+          },
+          {
+            "itemName": "level select p2"
+          },
+          {
+            "itemName": "level select p2 es"
+          },
+          {
+            "itemName": "revers select"
+          }
+        ]
+      },
+      {
+        "folderName": "Story levels",
+        "children": [
+          {
+            "itemName": "Tutorial"
+          },
+          {
+            "itemName": "Untitled scene"
+          },
+          {
+            "itemName": "scene2"
+          },
+          {
+            "itemName": "level3"
+          },
+          {
+            "itemName": "night"
+          },
+          {
+            "itemName": "night stuck"
+          },
+          {
+            "itemName": "sea"
+          },
+          {
+            "itemName": "HELL"
+          },
+          {
+            "itemName": "PIZZA"
+          },
+          {
+            "itemName": "SNOW"
+          },
+          {
+            "itemName": "SEASONS"
+          },
+          {
+            "itemName": "SPEED"
+          },
+          {
+            "itemName": "CASTLE"
+          },
+          {
+            "itemName": "CASTLE2"
+          },
+          {
+            "itemName": "BIG"
+          },
+          {
+            "itemName": "ISLAND"
+          },
+          {
+            "itemName": "ISLAND HELL"
+          },
+          {
+            "itemName": "DOBELGANGER"
+          },
+          {
+            "itemName": "PLANET"
+          },
+          {
+            "itemName": "DARNESS"
+          },
+          {
+            "itemName": "BOSS"
+          },
+          {
+            "itemName": "Ultimate Boss"
+          }
+        ]
+      },
+      {
+        "folderName": "Battle mode",
+        "children": [
+          {
+            "itemName": "startselectbattle"
+          },
+          {
+            "itemName": "battle"
+          },
+          {
+            "itemName": "battle HARD"
+          },
+          {
+            "itemName": "1V1"
+          },
+          {
+            "itemName": "long"
+          },
+          {
+            "itemName": "flipped"
+          },
+          {
+            "itemName": "steps and deps"
+          },
+          {
+            "itemName": "getting up"
+          },
+          {
+            "itemName": "getting down"
+          },
+          {
+            "itemName": "getting up fast"
+          },
+          {
+            "itemName": "diva's vs angrys"
+          },
+          {
+            "itemName": "diva's vs angrys 2"
+          },
+          {
+            "itemName": "diva's vs angrys 3"
+          },
+          {
+            "itemName": "diva's vs angrys 4"
+          }
+        ]
+      },
+      {
+        "folderName": "Reverse mode",
+        "children": [
+          {
+            "itemName": "revers 1"
+          },
+          {
+            "itemName": "revers 2"
+          },
+          {
+            "itemName": "revers 3"
+          }
+        ]
+      },
+      {
+        "folderName": "Endless mode",
+        "children": [
+          {
+            "itemName": "Endless"
+          },
+          {
+            "itemName": "infinite"
+          }
+        ]
+      },
+      {
+        "folderName": "Level editor",
+        "children": [
+          {
+            "itemName": "select editor"
+          },
+          {
+            "itemName": "editor 1"
+          },
+          {
+            "itemName": "editor2"
+          },
+          {
+            "itemName": "editor3"
+          },
+          {
+            "itemName": "editor4"
+          },
+          {
+            "itemName": "editor5"
+          },
+          {
+            "itemName": "editor6"
+          },
+          {
+            "itemName": "editor7"
+          }
+        ]
+      },
+      {
+        "folderName": "Game over and win",
+        "children": [
+          {
+            "itemName": "death"
+          },
+          {
+            "itemName": "Win"
+          }
+        ]
+      },
+      {
+        "folderName": "Not linked from any scene",
+        "children": [
+          {
+            "itemName": "BIG2"
+          },
+          {
+            "itemName": "hard1"
+          },
+          {
+            "itemName": "death2"
+          },
+          {
+            "itemName": "settings2"
+          },
+          {
+            "itemName": "S"
+          }
+        ]
       }
     ]
   },
