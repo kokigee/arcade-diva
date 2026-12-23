@@ -1,0 +1,10 @@
+# GDevelop autosave backups
+*.autosave
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Exported game builds (if you export into this folder)
+export/
+build/
