@@ -20,13 +20,11 @@ assets/
     tiles/                Textures for Tiled Sprite objects (floors, walls, repeating backgrounds)
     ui/                   Buttons, sliders, bars and other Panel Sprite / interface images
     icons/                Game icons for desktop, Android and iOS exports
-    misc/                 Images registered in the project but not attached to an object
   audio/
     music/                Background music (played with "Play music")
     sfx/                  Sound effects (played with "Play sound")
   fonts/                  TrueType fonts and bitmap fonts (.fnt + atlas .png)
 art-source/               Editable source art (e.g. GIMP .xcf files), not used by the game directly
-unused-assets/            Files that are not referenced by the project (kept in case they are needed)
 ```
 
 ## Scenes
