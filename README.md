@@ -37,17 +37,14 @@ Scenes are grouped into folders in GDevelop's Project Manager:
 | --- | --- |
 | Boot | startdisclamer, Patches |
 | Main menu | start, startquit?, selection mode, settings, stats, avatar, credits, diva's |
-| Shop | shopMENU, shop, shop es, diva tool |
-| Level select | level select (+ es / bwa1 / dp2 / p2 variants), revers select |
+| Shop | shopMENU, shop, diva tool |
+| Level select | level select, level select bwa1, level select dp2, level select p2, revers select |
 | Story levels | Tutorial, Untitled scene, scene2, level3, night, night stuck, sea, HELL, PIZZA, SNOW, SEASONS, SPEED, CASTLE, CASTLE2, BIG, ISLAND, ISLAND HELL, DOBELGANGER, PLANET, DARNESS, BOSS, Ultimate Boss |
 | Battle mode | startselectbattle, battle, battle HARD, 1V1, long, flipped, steps and deps, getting up, getting down, getting up fast, diva's vs angrys 1–4 |
 | Reverse mode | revers 1–3 |
 | Endless mode | Endless, infinite |
 | Level editor | select editor, editor 1–7 |
 | Game over and win | death, Win |
-| Not linked from any scene | BIG2, hard1, death2, settings2, S |
-
-Scenes in **Not linked from any scene** are not opened by any "Change scene" action. Check them before deleting.
 
 ## Working with Git
 
