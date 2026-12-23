@@ -36,7 +36,7 @@ Scenes are grouped into folders in GDevelop's Project Manager:
 | Folder | Scenes |
 | --- | --- |
 | Boot | startdisclamer, Patches |
-| Main menu | start, startquit?, selection mode, settings, stats, avatar, credits, diva's |
+| Main menu | start, startquit?, selection mode, settings, stats, credits, diva's |
 | Shop | shopMENU, shop, diva tool |
 | Level select | level select, level select bwa1, level select dp2, level select p2, revers select |
 | Story levels | Tutorial, Untitled scene, scene2, level3, night, night stuck, sea, HELL, PIZZA, SNOW, SEASONS, SPEED, CASTLE, CASTLE2, BIG, ISLAND, ISLAND HELL, DOBELGANGER, PLANET, DARNESS, BOSS, Ultimate Boss |
