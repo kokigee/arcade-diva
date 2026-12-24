@@ -6896,7 +6896,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5079575118131773,
+        "zoomFactor": 0.6197916666666714,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -8860,7 +8860,7 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "ver 1.1.5",
+          "string": "ver 1.2.5",
           "font": "gloriahallelujah-regular.ttf",
           "textAlignment": "left",
           "characterSize": 30,
@@ -8883,7 +8883,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "ver 1.1.5",
+            "text": "ver 1.2.5",
             "font": "gloriahallelujah-regular.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -23975,7 +23975,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.8635277700824057,
+        "zoomFactor": 0.2987985363606945,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -156050,9 +156050,9 @@
               },
               "parameters": [
                 "",
-                "\"saveN\"",
+                "\"EditorSelect\"",
                 "",
-                ""
+                "no"
               ]
             }
           ]
@@ -156286,7 +156286,7 @@
               },
               "parameters": [
                 "",
-                "\"saveN\"",
+                "\"EditorSelect\"",
                 ""
               ]
             }
@@ -156311,7 +156311,7 @@
               },
               "parameters": [
                 "",
-                "\"saveN\"",
+                "\"EditorSelect\"",
                 ""
               ]
             }
@@ -156336,7 +156336,7 @@
               },
               "parameters": [
                 "",
-                "\"saveN\"",
+                "\"EditorSelect\"",
                 ""
               ]
             }
@@ -159532,9 +159532,9 @@
               },
               "parameters": [
                 "",
-                "\"1\"",
+                "\"EditorSlot1\"",
                 "",
-                ""
+                "no"
               ]
             }
           ]
@@ -160231,7 +160231,7 @@
               },
               "parameters": [
                 "",
-                "\"1\"",
+                "\"EditorSlot1\"",
                 ""
               ]
             }
@@ -160257,7 +160257,7 @@
               },
               "parameters": [
                 "",
-                "\"1\""
+                "\"EditorSlot1\""
               ]
             }
           ]
@@ -163499,9 +163499,9 @@
               },
               "parameters": [
                 "",
-                "\"2\"",
+                "\"EditorSlot2\"",
                 "",
-                ""
+                "no"
               ]
             }
           ]
@@ -164198,7 +164198,7 @@
               },
               "parameters": [
                 "",
-                "\"2\"",
+                "\"EditorSlot2\"",
                 ""
               ]
             }
@@ -164224,7 +164224,7 @@
               },
               "parameters": [
                 "",
-                "\"2\""
+                "\"EditorSlot2\""
               ]
             }
           ]
@@ -167466,9 +167466,9 @@
               },
               "parameters": [
                 "",
-                "\"3\"",
+                "\"EditorSlot3\"",
                 "",
-                ""
+                "no"
               ]
             }
           ]
@@ -168165,7 +168165,7 @@
               },
               "parameters": [
                 "",
-                "\"3\"",
+                "\"EditorSlot3\"",
                 ""
               ]
             }
@@ -168191,7 +168191,7 @@
               },
               "parameters": [
                 "",
-                "\"3\""
+                "\"EditorSlot3\""
               ]
             }
           ]
@@ -171480,9 +171480,9 @@
               },
               "parameters": [
                 "",
-                "\"4\"",
+                "\"EditorSlot4\"",
                 "",
-                ""
+                "no"
               ]
             }
           ]
@@ -172179,7 +172179,7 @@
               },
               "parameters": [
                 "",
-                "\"4\"",
+                "\"EditorSlot4\"",
                 ""
               ]
             }
@@ -172205,7 +172205,7 @@
               },
               "parameters": [
                 "",
-                "\"4\""
+                "\"EditorSlot4\""
               ]
             }
           ]
@@ -175494,9 +175494,9 @@
               },
               "parameters": [
                 "",
-                "\"5\"",
+                "\"EditorSlot5\"",
                 "",
-                ""
+                "no"
               ]
             }
           ]
@@ -176193,7 +176193,7 @@
               },
               "parameters": [
                 "",
-                "\"5\"",
+                "\"EditorSlot5\"",
                 ""
               ]
             }
@@ -176219,7 +176219,7 @@
               },
               "parameters": [
                 "",
-                "\"5\""
+                "\"EditorSlot5\""
               ]
             }
           ]
@@ -179508,9 +179508,9 @@
               },
               "parameters": [
                 "",
-                "\"6\"",
+                "\"EditorSlot6\"",
                 "",
-                ""
+                "no"
               ]
             }
           ]
@@ -180207,7 +180207,7 @@
               },
               "parameters": [
                 "",
-                "\"6\"",
+                "\"EditorSlot6\"",
                 ""
               ]
             }
@@ -180233,7 +180233,7 @@
               },
               "parameters": [
                 "",
-                "\"6\""
+                "\"EditorSlot6\""
               ]
             }
           ]
@@ -183522,9 +183522,9 @@
               },
               "parameters": [
                 "",
-                "\"7\"",
+                "\"EditorSlot7\"",
                 "",
-                ""
+                "no"
               ]
             }
           ]
@@ -184221,7 +184221,7 @@
               },
               "parameters": [
                 "",
-                "\"7\"",
+                "\"EditorSlot7\"",
                 ""
               ]
             }
@@ -184247,7 +184247,7 @@
               },
               "parameters": [
                 "",
-                "\"7\""
+                "\"EditorSlot7\""
               ]
             }
           ]
