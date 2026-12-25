@@ -2,7 +2,7 @@
 
 A 2D arcade platformer, minigame collection, Tower Sprint challenge, and built-in level editor created by **kokigee** with [GDevelop 5](https://gdevelop.io) (`1920×1080`, current version **1.2.6**).
 
-Originally started in August 2026 as a fun side project (as the in-game `Start Disclaimer` puts it: *"this game is a fun project and is not meant to be good so keep your expectations low"*). Play or check updates at [arcadediva.kokigee.be](https://arcadediva.kokigee.be/).
+Originally started in August 2026 as a fun side project (as the in-game `Start Disclaimer` puts it: *"this game is a fun project and is not meant to be good so keep your expectations low"*). Play the older version at [arcadediva.kokigee.be](https://arcadediva.kokigee.be/).
 
 > Project created with GDevelop `5.6.279` and last saved with `5.6.289`.
 
