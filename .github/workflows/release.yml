@@ -1,0 +1,183 @@
+name: Build & Release Desktop Executables
+
+on:
+  push:
+    tags:
+      - '*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version number to embed in test builds (e.g. 1.2.6)'
+        required: false
+        default: '1.2.6'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    name: Export GDevelop project
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.meta.outputs.version }}
+      tag: ${{ steps.meta.outputs.tag }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Resolve build version
+        id: meta
+        shell: bash
+        run: |
+          if [[ "${GITHUB_REF}" == refs/tags/* ]]; then
+            RAW_TAG="${GITHUB_REF_NAME}"
+            echo "tag=${RAW_TAG}" >> "${GITHUB_OUTPUT}"
+          else
+            RAW_TAG="${{ inputs.version || '1.2.6' }}"
+            echo "tag=" >> "${GITHUB_OUTPUT}"
+          fi
+          CLEAN="${RAW_TAG#v}"
+          CLEAN="${CLEAN#V}"
+          if [[ "${CLEAN}" =~ ^[0-9]+\.[0-9]+\.[0-9]+([-.][0-9A-Za-z.-]+)?$ ]]; then
+            VERSION="${CLEAN}"
+          elif [[ "${CLEAN}" =~ ^[0-9]+\.[0-9]+$ ]]; then
+            VERSION="${CLEAN}.0"
+          elif [[ "${CLEAN}" =~ ^[0-9]+$ ]]; then
+            VERSION="${CLEAN}.0.0"
+          else
+            VERSION="1.0.0"
+          fi
+          echo "version=${VERSION}" >> "${GITHUB_OUTPUT}"
+          echo "Resolved tag='${RAW_TAG}', version='${VERSION}'"
+
+      - name: Cache gdcore-tools 5.6.289
+        id: cache-gdcore
+        uses: actions/cache@v4
+        with:
+          path: /tmp/gdcore-exporter
+          key: gdcore-tools-2.0.0-gd-v.5.6.289-autobuild
+
+      - name: Install gdcore-tools 5.6.289
+        if: steps.cache-gdcore.outputs.cache-hit != 'true'
+        shell: bash
+        run: |
+          mkdir -p /tmp/gdcore-exporter
+          cd /tmp/gdcore-exporter
+          npm init -y
+          npm install --no-audit --no-fund gdcore-tools@2.0.0-gd-v.5.6.289-autobuild
+
+      - name: Export project for Electron
+        shell: bash
+        run: |
+          node .github/scripts/export-electron.mjs \
+            --project "arcade diva.json" \
+            --out "build/electron-src" \
+            --gdcore "/tmp/gdcore-exporter/node_modules/gdcore-tools/src/index.mjs" \
+            --version "${{ steps.meta.outputs.version }}"
+
+      - name: Upload exported Electron source
+        uses: actions/upload-artifact@v4
+        with:
+          name: electron-src
+          path: build/electron-src
+          retention-days: 1
+          if-no-files-found: error
+
+  build:
+    name: Build (${{ matrix.platform }})
+    needs: export
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            platform: windows
+            flag: --win
+          - os: macos-latest
+            platform: macos
+            flag: --mac
+          - os: ubuntu-latest
+            platform: linux
+            flag: --linux
+
+    steps:
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Download exported Electron source
+        uses: actions/download-artifact@v4
+        with:
+          name: electron-src
+          path: electron-src
+
+      - name: Install Electron dependencies
+        working-directory: electron-src
+        shell: bash
+        run: npm install --no-audit --no-fund
+
+      - name: Package executable with electron-builder
+        working-directory: electron-src
+        shell: bash
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: npx electron-builder ${{ matrix.flag }} --publish never
+
+      - name: Collect distributable executables
+        shell: bash
+        run: |
+          shopt -s nullglob
+          mkdir -p release-assets
+          for f in electron-src/dist/*.exe electron-src/dist/*.dmg electron-src/dist/*.AppImage electron-src/dist/*.tar.gz; do
+            cp "$f" release-assets/
+          done
+          COUNT=$(find release-assets -maxdepth 1 -type f | wc -l)
+          if [[ "$COUNT" -lt 1 ]]; then
+            echo "No distributable files found in electron-src/dist/"
+            ls -la electron-src/dist/ || true
+            exit 1
+          fi
+          ls -lh release-assets/
+
+      - name: Upload ${{ matrix.platform }} executables
+        uses: actions/upload-artifact@v4
+        with:
+          name: arcade-diva-${{ matrix.platform }}
+          path: release-assets/*
+          if-no-files-found: error
+
+  release:
+    name: Publish GitHub Release
+    runs-on: ubuntu-latest
+    needs: [export, build]
+    if: startsWith(github.ref, 'refs/tags/')
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download all platform executables
+        uses: actions/download-artifact@v4
+        with:
+          pattern: arcade-diva-*
+          path: release-assets
+          merge-multiple: true
+
+      - name: List release assets
+        shell: bash
+        run: ls -lh release-assets/
+
+      - name: Create GitHub Release and attach executables
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Arcade Diva ${{ github.ref_name }}
+          generate_release_notes: true
+          files: release-assets/*
